@@ -33,11 +33,11 @@ taxpayers_income_over_1m,check,0.026,0,0,0.02938982798,0.03032
 avg_rate_income_15k_20k,check,0.048,0.05668562483,0.05747536696,0.05543921504,0.05673497528
 avg_rate_income_20k_30k,check,0.09,0.09834364234,0.09892616521,0.09744808768,0.09840238757
 avg_rate_income_30k_50k,check,0.123,0.1342933734,0.1340891376,0.1342766394,0.1339254489
-top_decile_sHR_assumed,model,,0.7451325351,,,
+top_decile_sHR_assumed,model,,0.750624964,,,
 top_decile_kaph_assumed,model,,0.6773091367,,,
-top_decile_sHR_lognormal,model,,,0.772564216,,
+top_decile_sHR_lognormal,model,,,0.7765089867,,
 top_decile_kaph_lognormal,model,,,0.5065325521,,
-top_decile_sHR_central,model,,,,0.4919432658,
+top_decile_sHR_central,model,,,,0.5018068778,
 top_decile_kaph_central,model,,,,0.3250510846,
-top_decile_sHR_counts,model,,,,,0.6563094991
+top_decile_sHR_counts,model,,,,,0.6622740615
 top_decile_kaph_counts,model,,,,,0.2752167362

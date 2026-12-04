@@ -209,6 +209,7 @@ Each is compared with a lump-sum tax, which has no distortion.
 **Higher-rate income tax** (a funding route for intervention 1).
 - **Yield:** £2.15bn per 1p in 2027-28, against £8.25bn for the basic rate ([HMRC ready reckoner, June 2025](https://www.gov.uk/government/statistics/direct-effects-of-illustrative-tax-changes)). Both are net of behaviour (the ready reckoner's note 3), and the model adds its own hours response, so the static yield (a quarter larger) is a sensitivity.
 - **Incidence (`sHR_j`) and exposure (`kaph_j`):** from the simulation that already sets the basic rate's incidence: each ETB decile (FYE 2024) is split into taxpayers, enough of them that the 2023-24 schedule reproduces the decile's income tax (`calibrate_cbp_households.py`, through `climate_dsge.quintiles`). Exposure is the income-weighted share of a decile's income whose marginal rate rises with the higher rate: 1 in the higher band, 1.5 in the personal allowance taper, 0 in the basic and additional bands. It enters labour supply as the basic rate's exposure does.
+- **Decile 1 is taken out of the higher rate.** The ETB records the bottom decile's income tax at 18% of its taxable income (£1,783 a household), against 8% and 9% in deciles 2 and 3, as households with low recorded income can still pay tax. To reproduce it, the simulation packs the decile's income into a few high earners: it reaches its floor of 0.3 taxpayers a household and still falls short, which puts about a third of the decile's income at the higher rate's margin and gives it 2% of the cost. Few, if any, higher-rate taxpayers are in the bottom decile, so it has no share of the cost and no exposure; its share is spread across deciles 2 to 10 in proportion to theirs. The statistics checked against HMRC below are the full simulation's.
 - **The spread of income within deciles is fitted to HMRC.** The basic rate's assumed spread (log-normal, 0.5 in every decile) would give, against HMRC's 2023-24 figures, too many higher-rate taxpayers (19% against 15.7%) and far too thin a top tail (the top 1% had 5% of income, against 12.4%), so three quarters of the higher-rate base would sit in the top decile, mostly at its margin. Instead deciles 1 to 9 share one log-normal spread (0.76) and the top decile has a log-normal body (0.91) with a Pareto tail (exponent 1.47) above its 90th percentile. The three are fitted by least squares to six HMRC statistics for 2023-24: the shares of taxpayers paying the higher and the additional rate, the shares of liabilities due at those rates, and the top 1% and 10%'s shares of income ([HMRC, Income Tax liabilities statistics, 2023-24 outturn](https://www.gov.uk/government/statistics/income-tax-liabilities-statistics-tax-year-2023-to-2024-to-tax-year-2026-to-2027/bulletin-commentary)). The largest miss is 5% (liabilities due at the higher rate). Statistics it is not fitted to land close too: the top 1%'s share of income tax, liabilities by marginal-rate group, the basic rate's average rate, the number with incomes over £1m. One log-normal per decile cannot fit both: matched to the shares of taxpayers, its tail is too thin (the one log-normal column).
 
 <!-- generated:cbp-higher-rate-fit -->
@@ -234,40 +235,40 @@ Each is compared with a lump-sum tax, which has no distortion.
 <!-- /generated:cbp-higher-rate-fit -->
 
 - **The base's size is right.** The static higher-rate base is 0.32 of the basic rate's, against 0.30 in HMRC's 2023-24 liabilities by band (0.33 at the basic rate's spread). A comparison with the ready reckoner's 2027-28 yields (0.26) would mislead: they are net of behaviour and come after four more years of frozen thresholds. What was wrong was the base's make-up: which households hold it and how much of it is at their margin.
-- **Who pays.** The top decile pays 49% of the cost (75% at the basic rate's spread), the ninth 17%, the eighth 11% and the seventh 8%; deciles 1 to 6 pay 15% between them. The top decile's exposure halves (0.33, from 0.68): much of its income is in the additional band, beyond the higher rate's reach.
+- **Who pays.** The top decile pays 50% of the cost (75% at the basic rate's spread), the ninth 18%, the eighth 11% and the seventh 8%; deciles 2 to 6 pay 14% between them and decile 1 none. The top decile's exposure halves (0.33, from 0.68): much of its income is in the additional band, beyond the higher rate's reach.
 
 <!-- generated:cbp-higher-rate-deciles -->
 | Decile | Share of cost, basic rate's spread | Share of cost, central | Exposure, basic rate's spread | Exposure, central |
 | --- | --- | --- | --- | --- |
-| 1 | 0.7% | 2.0% | 0.29 | 0.36 |
-| 2 | 0.1% | 0.7% | 0.04 | 0.10 |
+| 1 | 0.0% | 0.0% | 0.00 | 0.00 |
+| 2 | 0.1% | 0.8% | 0.04 | 0.10 |
 | 3 | 0.4% | 1.6% | 0.07 | 0.14 |
 | 4 | 0.7% | 2.5% | 0.10 | 0.17 |
-| 5 | 1.3% | 3.8% | 0.14 | 0.20 |
-| 6 | 1.8% | 4.8% | 0.16 | 0.22 |
-| 7 | 3.6% | 7.6% | 0.25 | 0.27 |
-| 8 | 5.7% | 10.7% | 0.31 | 0.30 |
-| 9 | 11.0% | 17.2% | 0.42 | 0.36 |
-| 10 | 74.5% | 49.2% | 0.68 | 0.33 |
+| 5 | 1.3% | 3.9% | 0.14 | 0.20 |
+| 6 | 1.8% | 4.9% | 0.16 | 0.22 |
+| 7 | 3.6% | 7.7% | 0.25 | 0.27 |
+| 8 | 5.8% | 10.9% | 0.31 | 0.30 |
+| 9 | 11.1% | 17.5% | 0.42 | 0.36 |
+| 10 | 75.1% | 50.2% | 0.68 | 0.33 |
 <!-- /generated:cbp-higher-rate-deciles -->
 
-- **Why it costs more GDP than the basic rate.** In a linear model the cost grows in proportion to the rate rise, so what matters is how much of each pound raised falls on income at the margin. The basic rate is paid by nearly every taxpayer, but for better-off households it falls mostly below their margin (the top decile pays 25% of its cost with an exposure of 0.08), so it raises money with little change in incentives. The higher rate is paid only by those whose marginal income it taxes. Per £ raised, and holding wages and consumption, households would give up 2.2 times as many hours under the higher rate as under the basic rate (3.1 at the basic rate's spread). Over ten years GDP is 0.135% lower (0.221% at the basic rate's spread), £1.18 of GDP for each £1 raised (£1.72), against 30p on the basic rate.
-- **The hours response is the crux.** The deciles that pay most respond with the model's labour supply elasticities (Frisch 0.39 to 0.42), a real response in hours. Estimates of higher-rate taxpayers' taxable income elasticity, which also counts avoidance, income shifting and moving, cluster around 0.3 to 0.4 with wide margins ([HMRC's study of Scotland's 2018-19 reform](https://www.gov.uk/government/publications/estimating-scottish-taxpayer-behaviour-in-response-to-scottish-income-tax-changes-introduced-in-2018-to-2019), as summarised by the [IFS](https://ifs.org.uk/articles/increases-scotlands-top-rate-income-tax-may-have-reduced-revenues-although-significant)); HMRC [found no change in labour market participation](https://gov.uk/government/publications/labour-market-participation-and-intra-uk-migration-of-taxpayers/impacts-of-2018-to-2019-scottish-income-tax-changes-on-intra-uk-migration-and-labour-market-participation), and the Scottish Fiscal Commission assumes smaller responses. So the model's real response sits at the top of that range. With half the exposure the route costs about as much GDP as the basic rate (-0.034% over ten years); with none, GDP rises (+0.051%), as the levies come off bills.
+- **Why it costs more GDP than the basic rate.** In a linear model the cost grows in proportion to the rate rise, so what matters is how much of each pound raised falls on income at the margin. The basic rate is paid by nearly every taxpayer, but for better-off households it falls mostly below their margin (the top decile pays 25% of its cost with an exposure of 0.08), so it raises money with little change in incentives. The higher rate is paid only by those whose marginal income it taxes. Per £ raised, and holding wages and consumption, households would give up 2.1 times as many hours under the higher rate as under the basic rate (3.0 at the basic rate's spread). Over ten years GDP is 0.127% lower (0.214% at the basic rate's spread), £1.13 of GDP for each £1 raised (£1.68), against 30p on the basic rate.
+- **The hours response is the crux.** The deciles that pay most respond with the model's labour supply elasticities (Frisch 0.39 to 0.42), a real response in hours. Estimates of higher-rate taxpayers' taxable income elasticity, which also counts avoidance, income shifting and moving, cluster around 0.3 to 0.4 with wide margins ([HMRC's study of Scotland's 2018-19 reform](https://www.gov.uk/government/publications/estimating-scottish-taxpayer-behaviour-in-response-to-scottish-income-tax-changes-introduced-in-2018-to-2019), as summarised by the [IFS](https://ifs.org.uk/articles/increases-scotlands-top-rate-income-tax-may-have-reduced-revenues-although-significant)); HMRC [found no change in labour market participation](https://gov.uk/government/publications/labour-market-participation-and-intra-uk-migration-of-taxpayers/impacts-of-2018-to-2019-scottish-income-tax-changes-on-intra-uk-migration-and-labour-market-participation), and the Scottish Fiscal Commission assumes smaller responses. So the model's real response sits at the top of that range. With half the exposure the route costs about as much GDP as the basic rate (-0.030% over ten years); with none, GDP rises (+0.052%), as the levies come off bills.
 
 <!-- generated:cbp-higher-rate-probe -->
 | Run | GDP 10 yrs | Consumption 10 yrs | Top decile consumption 10 yrs | GDP per £1 raised, 10 yrs | Higher rate, 5 yrs | Hours per £ raised, basic rate = 1 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Central calibration (the model's) | -0.135% | -0.094% | -0.284% | -118p | +2.58p | 2.2 |
-| The basic rate's spread (log-normal 0.5) | -0.221% | -0.160% | -0.713% | -172p | +2.71p | 3.1 |
-| One log-normal per decile | -0.153% | -0.103% | -0.523% | -130p | +2.62p | 2.4 |
-| Pareto tail, matched to numbers of taxpayers | -0.101% | -0.066% | -0.299% | -92p | +2.53p | 1.9 |
-| Central, static yield of 1p (x1.25) | -0.092% | -0.062% | -0.224% | -85p | +2.03p | 1.8 |
-| Central, half the exposure at the margin | -0.034% | -0.020% | -0.150% | -33p | +2.47p | 1.1 |
-| Central, no exposure at the margin | +0.051% | +0.034% | -0.056% | 59p | +2.38p | 0.0 |
+| Central calibration (the model's) | -0.127% | -0.087% | -0.282% | -113p | +2.57p | 2.1 |
+| The basic rate's spread (log-normal 0.5) | -0.214% | -0.153% | -0.705% | -168p | +2.70p | 3.0 |
+| One log-normal per decile | -0.148% | -0.099% | -0.520% | -127p | +2.61p | 2.4 |
+| Pareto tail, matched to numbers of taxpayers | -0.096% | -0.061% | -0.297% | -88p | +2.53p | 1.8 |
+| Central, static yield of 1p (x1.25) | -0.086% | -0.056% | -0.224% | -80p | +2.02p | 1.7 |
+| Central, half the exposure at the margin | -0.030% | -0.017% | -0.151% | -30p | +2.46p | 1.1 |
+| Central, no exposure at the margin | +0.052% | +0.035% | -0.058% | 59p | +2.38p | 0.0 |
 | Basic-rate route, for comparison | -0.030% | -0.022% | -0.009% | -30p |  | 1.0 |
 <!-- /generated:cbp-higher-rate-probe -->
 
-- **Caveats.** It is a simulation, not microdata. Its taxpayers by rate run about 10% above HMRC's numbers, as the ETB's income tax runs 11% above the Survey's, so shares are fitted, not numbers; fitting the numbers instead (the counts row) gives a smaller cost (-0.101%). The fitted spread for deciles 1 to 9 puts too many taxpayers below £20,000 (32% against 23%), which matters little for the higher rate. The bottom decile's exposure (0.36) and share (2%) are an artefact of the few high-income taxpayers the simulation must put there to match its income tax; its labour income is small. No published decile breakdown of a higher-rate rise was found to check against. The script and the runs are `review/higher_rate_probe.py`.
+- **Caveats.** It is a simulation, not microdata. Its taxpayers by rate run about 10% above HMRC's numbers, as the ETB's income tax runs 11% above the Survey's, so shares are fitted, not numbers; fitting the numbers instead (the counts row) gives a smaller cost (-0.096%). The fitted spread for deciles 1 to 9 puts too many taxpayers below £20,000 (32% against 23%), which matters little for the higher rate. The bottom decile's exposure (0.36) and share (2%) are an artefact of the few high-income taxpayers the simulation must put there to match its income tax; its labour income is small. No published decile breakdown of a higher-rate rise was found to check against. The script and the runs are `review/higher_rate_probe.py`.
 
 ## 5. Interest rate rule on the gap from potential
 

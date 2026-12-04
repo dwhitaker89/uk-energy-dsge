@@ -78,7 +78,7 @@ Intervention 1 costs the Exchequer directly. It runs under five routes:
 
 Borrowing carries a cost. Each point of debt to GDP adds 3 basis points a year to the government's borrowing rate on the whole debt stock as it reprices, and half of that reaches firms. About a third of the extra interest goes to overseas holders of gilts. Markets are assumed to look through the public lender's loans, which are matched by assets; counting them as debt is a sensitivity (intervention 2). Interventions 2 to 4 have no direct Exchequer cost: VAT (or income tax for 2) only steadies debt and barely moves.
 
-**The higher rate.** Raising the levies' cost on the higher rate alone needs about 2.6p for five years (against 0.64p on the basic rate), on roughly a sixth of taxpayers. Half the cost falls on the top tenth of households and most of the rest on the seventh to ninth. The rise taxes their income at the margin, so they work less: GDP is 0.135% lower over ten years, about £1.18 of GDP for each £1 raised, against 30p on the basic rate. The poorest deciles are barely touched. How each decile pays and responds comes from the simulation that sets the basic rate's incidence, with the spread of income fitted to HMRC's 2023-24 statistics (evidence note, section 4). The cost turns on how much higher-rate taxpayers cut their hours, which the model sets at the top of the evidence: at half that response the route costs about as much GDP as the basic rate.
+**The higher rate.** Raising the levies' cost on the higher rate alone needs about 2.6p for five years (against 0.64p on the basic rate), on roughly a sixth of taxpayers. Half the cost falls on the top tenth of households and most of the rest on the seventh to ninth. The rise taxes their income at the margin, so they work less: GDP is 0.127% lower over ten years, about £1.13 of GDP for each £1 raised, against 30p on the basic rate. The poorest deciles pay little of it, and the bottom decile none. How each decile pays and responds comes from the simulation that sets the basic rate's incidence, with the spread of income fitted to HMRC's 2023-24 statistics (evidence note, section 4). The cost turns on how much higher-rate taxpayers cut their hours, which the model sets at the top of the evidence: at half that response the route costs about as much GDP as the basic rate.
 
 **With the gilt premium at its upper bound (4bp a year per point of debt to GDP, against 3bp):**
 
@@ -99,7 +99,7 @@ The premium rises smoothly with debt. It cannot show a sudden repricing like Sep
 | 1 RO and FiT levies: own effect (lump-sum tax, benchmark) | +0.038% | +0.040% | +0.059% | +0.049% | +0.050% | +0.013% | £11.3bn | £6.4bn | 43p | lump-sum tax (benchmark) | -0.2 |
 | 1 (VAT) | +0.023% | -0.046% | -0.017% | -0.059% | +0.025% | +0.016% | £7.1bn | -£6.7bn | 21p | VAT +0.79pp | 0.0 |
 | 1 (basic-rate income tax) | -0.030% | -0.022% | +0.045% | -0.009% | -0.046% | +0.005% | -£8.0bn | -£3.8bn | -30p | Basic rate +0.64p | -0.1 |
-| 1 (higher-rate income tax) | -0.135% | -0.094% | -0.009% | -0.284% | -0.174% | -0.038% | -£39.1bn | -£16.5bn | -118p | Higher rate +2.58p | 0.0 |
+| 1 (higher-rate income tax) | -0.127% | -0.087% | +0.087% | -0.282% | -0.165% | -0.033% | -£36.8bn | -£15.2bn | -113p | Higher rate +2.57p | 0.0 |
 | 1 (borrow, then basic-rate income tax) | -0.023% | +0.005% | +0.063% | +0.035% | +0.037% | -0.075% | -£9.4bn | -£0.8bn |  | none for five years | +0.7 |
 | 1 (borrow, then cut spending) | -0.023% | +0.101% | +0.110% | +0.113% | +0.011% | -0.042% | -£8.0bn | £17.1bn |  | none | +0.6 |
 | 2 Public lending (VAT steadies debt) | +0.024% | +0.013% | +0.026% | -0.020% | +0.009% | +0.056% | £8.9bn | £3.4bn |  | VAT -0.02pp | -0.1 |
@@ -132,7 +132,7 @@ Public lending's first two rows differ only in whether markets count the public 
 | 4 Storage | +0.007% | +0.005% |  |  |  |  |
 | 1 Levies (VAT) | +0.023% | +0.011% |  |  |  |  |
 | 1 Levies (basic rate) | -0.030% | -0.020% | +0.011% |  |  |  |
-| 1 Levies (higher rate) | -0.135% | -0.068% | -0.034% |  |  |  |
+| 1 Levies (higher rate) | -0.127% | -0.065% | -0.030% |  |  |  |
 | Package: cut what the system costs | +0.031% | +0.019% |  | -0.171% | +0.025% | +0.052% |
 | Package: all four (levies paid by VAT) | +0.054% | +0.030% |  | -0.148% | +0.048% | +0.075% |
 <!-- /generated:cbp-model-choices -->
@@ -165,7 +165,7 @@ Bills barely depend on the funding route. The full path for every year is in `ou
 | Intervention (funding) | Public borrowing | Taxpayers (funding measure) | All bill payers | Generators' constraint and curtailment income | Network owners (paid sooner) | Of these two, overseas owners | Storage costs paid abroad | Investors (cheaper finance) | Gas imports for power (saving) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Levies (VAT) | +0.1 | -6.4 | +6.6 | -0.2 |  | -0.2 |  |  | -0.2 |
-| 1 (higher-rate income tax) | -0.1 | -6.3 | +6.7 | -0.2 |  | -0.2 |  |  | -0.2 |
+| 1 (higher-rate income tax) | 0.0 | -6.3 | +6.7 | -0.2 |  | -0.2 |  |  | -0.2 |
 | 1 (borrow, then income tax) | -5.2 |  | +6.7 | -0.2 |  | -0.2 |  |  | -0.2 |
 | 2 Public lending (VAT) | +0.4 | +0.1 | +0.3 | 0.0 |  | 0.0 |  | -0.1 | 0.0 |
 | 3 Network on time | +0.2 | +0.1 | +0.7 | -0.9 | +0.2 | -0.6 |  |  | +0.6 |
@@ -177,7 +177,7 @@ Overseas owners: 80% of generators and 60% of network owners (see the evidence n
 **What the results show.**
 
 *Change who pays.*
-- **Paying the levies from taxation (1) gives the largest bill savings, but taxpayers pay about as much as bill payers gain.** On its own, paid by a lump-sum tax with no distortion, it raises GDP 0.038% over ten years; how it is paid for decides the rest. VAT raises GDP but lowers consumption, most for the richest decile. The basic rate protects the poorest decile but lowers GDP. The higher rate protects the poorest deciles too, at a larger cost: GDP 0.135% lower over ten years. Over ten years each £1 of tax buys about 21p of GDP under VAT, and costs about 30p under the basic rate and £1.18 under the higher rate.
+- **Paying the levies from taxation (1) gives the largest bill savings, but taxpayers pay about as much as bill payers gain.** On its own, paid by a lump-sum tax with no distortion, it raises GDP 0.038% over ten years; how it is paid for decides the rest. VAT raises GDP but lowers consumption, most for the richest decile. The basic rate protects the poorest decile but lowers GDP. The higher rate protects the poorest deciles too, at a larger cost: GDP 0.127% lower over ten years. Over ten years each £1 of tax buys about 21p of GDP under VAT, and costs about 30p under the basic rate and £1.13 under the higher rate.
 - **Borrowing then raising income tax gives the biggest five-year gain, which reverses over ten years.** Interest and the debt premium build up, then taxes or spending cuts bring debt back down: by 2040-41 GDP is 0.075% lower. Borrowing then cutting spending raises private consumption by shrinking public services, which the model doesn't value.
 
 *Cut what the system costs.*
@@ -195,8 +195,8 @@ Only intervention 1 costs the Exchequer directly: £44.7bn over ten years. Inter
 <!-- generated:cbp-financing-gdp -->
 | GDP, 10 yrs | VAT | Basic rate | Higher rate | Borrow, then basic rate | Borrow, then spending cuts | Lump-sum tax (no distortion) |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 Levies off bills | +0.023% | -0.030% | -0.135% | -0.023% | -0.023% | +0.038% |
-| 2 Cheaper finance | +0.024% | +0.019% | +0.020% | n/a | n/a | +0.015% |
+| 1 Levies off bills | +0.023% | -0.030% | -0.127% | -0.023% | -0.023% | +0.038% |
+| 2 Cheaper finance | +0.024% | +0.019% | +0.019% | n/a | n/a | +0.015% |
 | 3 Network on time | +0.011% | +0.012% | +0.014% | n/a | n/a | +0.010% |
 | 4 Storage | +0.007% | +0.007% | +0.007% | n/a | n/a | +0.006% |
 <!-- /generated:cbp-financing-gdp -->
@@ -204,13 +204,13 @@ Only intervention 1 costs the Exchequer directly: £44.7bn over ten years. Inter
 <!-- generated:cbp-financing-consumption -->
 | Consumption, 10 yrs | VAT | Basic rate | Higher rate | Borrow, then basic rate | Borrow, then spending cuts | Lump-sum tax (no distortion) |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 Levies off bills | -0.046% | -0.022% | -0.094% | +0.005% | +0.101% | +0.040% |
-| 2 Cheaper finance | +0.013% | +0.027% | +0.037% | n/a | n/a | +0.021% |
+| 1 Levies off bills | -0.046% | -0.022% | -0.087% | +0.005% | +0.101% | +0.040% |
+| 2 Cheaper finance | +0.013% | +0.027% | +0.036% | n/a | n/a | +0.021% |
 | 3 Network on time | +0.023% | +0.024% | +0.026% | n/a | n/a | +0.021% |
 | 4 Storage | +0.052% | +0.054% | +0.056% | n/a | n/a | +0.053% |
 <!-- /generated:cbp-financing-consumption -->
 
-**For the levies, the sign is a race between two numbers per £1 of cost.** Paid by a lump-sum tax, the levy reform adds about 35p of GDP over ten years for each £1 it costs. Paying for it costs about 13p under VAT, 61p under the basic rate and £1.56 under the higher rate, so only VAT leaves GDP higher. Income tax lowers GDP here because, in this model, it costs more per £1 than the policy returns, not because it always does.
+**For the levies, the sign is a race between two numbers per £1 of cost.** Paid by a lump-sum tax, the levy reform adds about 35p of GDP over ten years for each £1 it costs. Paying for it costs about 13p under VAT, 61p under the basic rate and £1.49 under the higher rate, so only VAT leaves GDP higher. Income tax lowers GDP here because, in this model, it costs more per £1 than the policy returns, not because it always does.
 
 <!-- generated:cbp-financing-per-pound -->
 | How the levies are paid for | GDP 5 yrs | GDP 10 yrs | GDP 2040-41 | GDP per £1 of cost, 10 yrs | Cost of paying this way, per £1 | Consumption 10 yrs |
@@ -220,16 +220,16 @@ Only intervention 1 costs the Exchequer directly: £44.7bn over ten years. Inter
 | Basic rate | -0.046% | -0.030% | +0.005% | -26p | 61p | -0.022% |
 | Basic rate, half the hours response | +0.008% | +0.011% | +0.015% | 10p | 24p | +0.006% |
 | Basic rate, refitted to HMRC's income spread | -0.039% | -0.025% | +0.007% | -21p | 56p | -0.018% |
-| Higher rate | -0.174% | -0.135% | -0.038% | -121p | 156p | -0.094% |
-| Higher rate, half the hours response | -0.052% | -0.034% | +0.008% | -29p | 64p | -0.020% |
-| Higher rate, static yield of 1p | -0.124% | -0.092% | -0.015% | -83p | 117p | -0.062% |
+| Higher rate | -0.165% | -0.127% | -0.033% | -114p | 149p | -0.087% |
+| Higher rate, half the hours response | -0.048% | -0.030% | +0.009% | -26p | 61p | -0.017% |
+| Higher rate, static yield of 1p | -0.118% | -0.086% | -0.012% | -77p | 112p | -0.056% |
 | Borrow, then basic rate | +0.037% | -0.023% | -0.075% | -27p | 61p | +0.005% |
 | Borrow, then spending cuts | +0.011% | -0.023% | -0.042% | -24p | 59p | +0.101% |
 <!-- /generated:cbp-financing-per-pound -->
 
-Per £1 of the levies' ten-year cost under VAT (£44.7bn), the same for every route. The results table above divides by the tax each route raises instead, so its figures differ a little (basic rate -30p, higher rate -118p).
+Per £1 of the levies' ten-year cost under VAT (£44.7bn), the same for every route. The results table above divides by the tax each route raises instead, so its figures differ a little (basic rate -30p, higher rate -113p).
 
-- **The cost of income tax rests on the hours response.** The central case keeps the model's labour supply elasticities (Frisch 0.39 to 0.66 by decile). With half the response the basic rate costs about 24p per £1 and the levies paid by it raise GDP (+0.011% over ten years); with half the response the higher rate costs about 64p. HMRC's study of Scotland's 2018-19 reform found little response below the higher-rate threshold (evidence note, section 4).
+- **The cost of income tax rests on the hours response.** The central case keeps the model's labour supply elasticities (Frisch 0.39 to 0.66 by decile). With half the response the basic rate costs about 24p per £1 and the levies paid by it raise GDP (+0.011% over ten years); with half the response the higher rate costs about 61p. HMRC's study of Scotland's 2018-19 reform found little response below the higher-rate threshold (evidence note, section 4).
 - **Refitting the basic rate** to the spread of income fitted for the higher rate barely moves it (-0.025% over ten years); the basic rate keeps its own parameters.
 - **Timing.** Paid by the basic rate, the levies lower GDP over five years (-0.046%) and ten (-0.030%), but raise it slightly by 2040-41 (+0.005%), as the levies and the tax run down. Borrowing first raises GDP over five years (+0.037%), then lowers it over ten (-0.023%) and by 2040-41 (-0.075%).
 - **Consumption tells a different story.** VAT raises GDP but lowers consumption, most for the richest decile; the basic rate lowers consumption less and raises the poorest decile's.
@@ -325,12 +325,12 @@ Each intervention is appraised the same way: what it consists of; whether it is 
 | Cost or trade-off | In the results? | Size |
 |---|---|---|
 | A transfer, not a saving: the subsidy is still paid, by taxpayers rather than bill payers | Yes | £44.7bn over ten years |
-| The tax that pays for it distorts | Yes, route by route | Per £1 of cost, the policy returns 35p of GDP; paying for it costs 13p under VAT, 61p under the basic rate and £1.56 under the higher rate |
+| The tax that pays for it distorts | Yes, route by route | Per £1 of cost, the policy returns 35p of GDP; paying for it costs 13p under VAT, 61p under the basic rate and £1.49 under the higher rate |
 | Who gains and who pays shifts across households | Yes | VAT lowers the richest decile's consumption most; the basic rate protects the poorest decile |
 | Fiscal headroom used for bills rather than other priorities | No | Half of the £15bn headroom in 2029-30 |
 | A lower electricity price weakens the incentive to save electricity | Yes, through demand | Gas imports for power rise about £0.2bn a year |
 
-**What the model finds.** Bills fall about £78 in 2029-30, £45 in 2033-34 and £4 by 2040-41. GDP over ten years: +0.038% on its own, +0.023% under VAT, -0.030% under the basic rate and -0.135% under the higher rate. It does more for energy-intensive industry than any other intervention (+0.4% over ten years). Funding routes and deciles: tables above.
+**What the model finds.** Bills fall about £78 in 2029-30, £45 in 2033-34 and £4 by 2040-41. GDP over ten years: +0.038% on its own, +0.023% under VAT, -0.030% under the basic rate and -0.127% under the higher rate. It does more for energy-intensive industry than any other intervention (+0.4% over ten years). Funding routes and deciles: tables above.
 
 ### Bill support in a gas price spike, paid by the Electricity Generator Levy (change who pays)
 

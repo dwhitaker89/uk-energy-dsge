@@ -31,6 +31,14 @@ calibration's parameters and statistics against HMRC's) and ``higher_rate_varian
   has more taxpayers than the Survey however it is calibrated, so shares are central. HMRC's ready reckoner is
   not used: its yields are net of behaviour (its note 3) and for later years, where the simulation's base is
   static. The basic rate's parameters are left as they are.
+
+  **Decile 1 is taken out of the higher rate** (``NO_HIGHER_RATE``): no share of its cost and no exposure at the
+  margin. The ETB records the bottom decile's income tax at 18% of its taxable income (£1,783 a household), twice
+  the rate of deciles 2 and 3, as households with low recorded income can still pay tax; to reproduce it, the
+  simulation packs the decile's income into a few high earners (it reaches its floor of 0.3 taxpayers a household
+  and still falls short), which put a third of the decile's income at the higher rate's margin. Few, if any,
+  higher-rate taxpayers are in the bottom decile, so its simulated share of the cost (about 2%) is spread across
+  deciles 2 to 10 in proportion to theirs. The statistics checked against HMRC are the full simulation's.
 - **Fixed network charges** (``nfw_j``): since April 2023 households pay the transmission demand residual as the
   same charge per site, so each decile's share of households' fixed network charges is its share of households
   (ETB, number of households).
@@ -95,6 +103,7 @@ TARGETS = {
 TOP = (1, 5, 10, 50)  # top percentiles of taxpayers HMRC reports
 RANGES = {"under_20k": (0, 20_000), "20k_50k": (20_000, 50_000), "50k_plus": (50_000, np.inf)}
 RATE_RANGES = {"15k_20k": (15_000, 20_000), "20k_30k": (20_000, 30_000), "30k_50k": (30_000, 50_000)}
+NO_HIGHER_RATE = (1,)  # deciles taken out of the higher rate: see the module docstring
 
 
 def hmrc() -> dict[str, float]:
@@ -232,6 +241,9 @@ def decile_table(sim: pd.DataFrame) -> pd.DataFrame:
             "marginal_rate": sim["marginal_rate"],
         }
     ).reset_index(drop=True)
+    out["higher_1p_bn_simulated"] = out["higher_1p_bn"]
+    out["higher_marginal_share_simulated"] = out["higher_marginal_share"]
+    out.loc[out["decile"].isin(NO_HIGHER_RATE), ["higher_1p_bn", "higher_marginal_share"]] = 0.0
     out["sHR"] = out["higher_1p_bn"] / out["higher_1p_bn"].sum()
     out["sIT_check"] = out["basic_1p_bn"] / out["basic_1p_bn"].sum()
     out["nfw"] = out["households_k"] / out["households_k"].sum()
@@ -266,7 +278,8 @@ def write_include(deciles: pd.DataFrame, quintiles: pd.DataFrame, x: Sequence[fl
         "// schedule) with the spread of taxable income fitted to HMRC's 2023-24 taxpayers by rate, liabilities by",
         f"// band and top income shares (log s.d. {x[0]:.4f} in deciles 1 to 9; top decile {x[1]:.4f} with a Pareto",
         f"// tail, exponent {x[2]:.4f}, above its 90th percentile); households' fixed network charges by decile in",
-        "// proportion to households (nfw, ETB).",
+        "// proportion to households (nfw, ETB). Decile 1 is taken out of the higher rate (sHR_1 = kaph_1 = 0): its",
+        "// simulated higher-rate income comes from the ETB's high income tax for the bottom decile.",
         "@#if nq == 10",
         line(deciles, "sHR", "sHR"),
         line(deciles, "higher_marginal_share", "kaph"),

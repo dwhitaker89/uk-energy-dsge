@@ -4,13 +4,14 @@
 // schedule) with the spread of taxable income fitted to HMRC's 2023-24 taxpayers by rate, liabilities by
 // band and top income shares (log s.d. 0.7602 in deciles 1 to 9; top decile 0.9051 with a Pareto
 // tail, exponent 1.4669, above its 90th percentile); households' fixed network charges by decile in
-// proportion to households (nfw, ETB).
+// proportion to households (nfw, ETB). Decile 1 is taken out of the higher rate (sHR_1 = kaph_1 = 0): its
+// simulated higher-rate income comes from the ETB's high income tax for the bottom decile.
 @#if nq == 10
-sHR_1 = 0.0196561914; sHR_2 = 0.007413353206; sHR_3 = 0.01559822807; sHR_4 = 0.02466096775; sHR_5 = 0.03818331645; sHR_6 = 0.04838114929; sHR_7 = 0.07551162374; sHR_8 = 0.1067582469; sHR_9 = 0.1718936574; sHR_10 = 0.4919432658;
-kaph_1 = 0.3567933585; kaph_2 = 0.1007792711; kaph_3 = 0.1388156186; kaph_4 = 0.1685597259; kaph_5 = 0.2027954926; kaph_6 = 0.2178196372; kaph_7 = 0.2678378399; kaph_8 = 0.2997343798; kaph_9 = 0.3621501366; kaph_10 = 0.3250510846;
+sHR_1 = 0; sHR_2 = 0.007561993191; sHR_3 = 0.01591097728; sHR_4 = 0.02515542765; sHR_5 = 0.03894890355; sHR_6 = 0.04935120604; sHR_7 = 0.07702565475; sHR_8 = 0.1088987822; sHR_9 = 0.1753401775; sHR_10 = 0.5018068778;
+kaph_1 = 0; kaph_2 = 0.1007792711; kaph_3 = 0.1388156186; kaph_4 = 0.1685597259; kaph_5 = 0.2027954926; kaph_6 = 0.2178196372; kaph_7 = 0.2678378399; kaph_8 = 0.2997343798; kaph_9 = 0.3621501366; kaph_10 = 0.3250510846;
 nfw_1 = 0.1044618684; nfw_2 = 0.1021061144; nfw_3 = 0.1046728315; nfw_4 = 0.1028444851; nfw_5 = 0.09851974263; nfw_6 = 0.09693751978; nfw_7 = 0.09331598748; nfw_8 = 0.09299954291; nfw_9 = 0.09753524841; nfw_10 = 0.1066066594;
 @#else
-sHR_1 = 0.02706954461; sHR_2 = 0.04025919581; sHR_3 = 0.08656446574; sHR_4 = 0.1822698706; sHR_5 = 0.6638369232;
-kaph_1 = 0.186524304; kaph_2 = 0.1554554826; kaph_3 = 0.2109501035; kaph_4 = 0.2856944234; kaph_5 = 0.3376010446;
+sHR_1 = 0.007561993191; sHR_2 = 0.04106640493; sHR_3 = 0.0883001096; sHR_4 = 0.1859244369; sHR_5 = 0.6771470553;
+kaph_1 = 0.0670259648; kaph_2 = 0.1554554826; kaph_3 = 0.2109501035; kaph_4 = 0.2856944234; kaph_5 = 0.3376010446;
 nfw_1 = 0.2065679828; nfw_2 = 0.2075173166; nfw_3 = 0.1954572624; nfw_4 = 0.1863155304; nfw_5 = 0.2041419078;
 @#endif

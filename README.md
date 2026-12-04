@@ -39,7 +39,7 @@ Together, cutting what the system costs raises GDP 0.031% over ten years and 0.0
 
 **2. Growth.**
 - **Cutting system costs raises GDP whichever tax steadies debt, at no direct cost to the Exchequer.** Cheaper finance gains most: GDP 0.024% higher over ten years and 0.056% by 2040-41, about £8.9bn in present value. It builds slowly, and only if markets look through the public lender's loans: counted as debt, a loan book that size raises the cost of all government borrowing, and GDP falls 0.18% over ten years. Getting the grid back on time raises GDP 0.011% over ten years (£3.3bn), most of it early: +0.015% over the first five years. Its size rests on NESO's estimates of the clean power a year's slip of the key 2030 transmission projects would lose (about 6.8 TWh: +0.010% if every project commissions at the end of its year, +0.027% if all six miss 2030), and on when a late grid would catch up. The central case is April 2035, when LCP Delta expects the 95% clean power goal on current plans and the early end of Cornwall Insight's range. If it caught up in 2032, the gain would be +0.005%; if it never did, +0.033%, the strongest case of all. Storage adds +0.007%.
-- **Changing who pays is a bills and distribution policy; its growth effect depends on how it is funded.** On its own, taking the levies off bills raises GDP 0.038% over ten years, about 35p for each £1 it costs. The tax that pays for it takes back about 13p under VAT, 61p under the basic rate and £1.56 under the higher rate. So only VAT leaves GDP higher (+0.023%, at a cost to consumption); the basic rate gives -0.030% and the higher rate -0.135%. Borrowing first raises GDP for five years, then lowers it. At half the model's hours response, which is nearer the UK evidence below the higher rate, the basic-rate route raises GDP too (+0.011%).
+- **Changing who pays is a bills and distribution policy; its growth effect depends on how it is funded.** On its own, taking the levies off bills raises GDP 0.038% over ten years, about 35p for each £1 it costs. The tax that pays for it takes back about 13p under VAT, 61p under the basic rate and £1.49 under the higher rate. So only VAT leaves GDP higher (+0.023%, at a cost to consumption); the basic rate gives -0.030% and the higher rate -0.127%. Borrowing first raises GDP for five years, then lowers it. At half the model's hours response, which is nearer the UK evidence below the higher rate, the basic-rate route raises GDP too (+0.011%).
 - **Bill cuts and growth pull apart.** Taking the levies off bills cuts them most, but its growth effect turns on the tax that pays; the strongest growth case, cheaper finance, cuts them by nothing at first and £13 a year by 2040-41.
 - **Living standards gain more than output where the costs removed were paid abroad.** Most generators are overseas-owned, so storage raises consumption 0.052%, far more than GDP (+0.007%). With the network on time consumption also rises more than GDP (+0.023% against +0.011%), as payments to overseas generators fall.
 
@@ -80,7 +80,7 @@ GDP and consumption are % changes from the baseline, averaged over the ten years
 | 1 Levies: own effect (benchmark) | +0.038% | +0.040% | +0.059% | +0.013% | £11.3bn | -£78 | -£4 |
 | 1 Levies (VAT) | +0.023% | -0.046% | -0.017% | +0.016% | £7.1bn | -£78 | -£4 |
 | 1 Levies (basic-rate income tax) | -0.030% | -0.022% | +0.045% | +0.005% | -£8.0bn | -£79 | -£4 |
-| 1 Levies (higher-rate income tax) | -0.135% | -0.094% | -0.009% | -0.038% | -£39.1bn | -£79 | -£4 |
+| 1 Levies (higher-rate income tax) | -0.127% | -0.087% | +0.087% | -0.033% | -£36.8bn | -£79 | -£4 |
 | 1 Levies (borrow, then income tax) | -0.023% | +0.005% | +0.063% | -0.075% | -£9.4bn | -£78 | -£4 |
 | 2 Public lending | +0.024% | +0.013% | +0.026% | +0.056% | £8.9bn | £0 | -£13 |
 | 2 Public lending, loans counted as debt | -0.178% | +0.077% | +0.013% | -0.269% | -£60.9bn | £0 | -£10 |
@@ -111,7 +111,7 @@ Public lending's two rows differ only in whether markets count the public lender
 | 4 Storage | +0.007% | +0.005% |  |  |  |  |
 | 1 Levies (VAT) | +0.023% | +0.011% |  |  |  |  |
 | 1 Levies (basic rate) | -0.030% | -0.020% | +0.011% |  |  |  |
-| 1 Levies (higher rate) | -0.135% | -0.068% | -0.034% |  |  |  |
+| 1 Levies (higher rate) | -0.127% | -0.065% | -0.030% |  |  |  |
 | Package: cut what the system costs | +0.031% | +0.019% |  | -0.171% | +0.025% | +0.052% |
 | Package: all four (levies paid by VAT) | +0.054% | +0.030% |  | -0.148% | +0.048% | +0.075% |
 <!-- /generated:cbp-model-choices -->
@@ -130,25 +130,25 @@ An example for one intervention: taking the RO and FiT levies off bills (1), pai
 <!-- generated:cbp-levy-deciles -->
 | Decile | Own effect (lump-sum tax) | VAT | Basic rate | Higher rate | Borrow, then basic rate | Borrow, then spending cuts |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 (lowest incomes) | +0.059% | -0.017% | +0.045% | -0.009% | +0.063% | +0.110% |
+| 1 (lowest incomes) | +0.059% | -0.017% | +0.045% | +0.087% | +0.063% | +0.110% |
 | 2 | +0.044% | -0.021% | +0.014% | +0.042% | +0.036% | +0.099% |
 | 3 | +0.047% | -0.040% | +0.002% | +0.024% | +0.023% | +0.098% |
 | 4 | +0.039% | -0.038% | -0.021% | -0.001% | +0.005% | +0.102% |
 | 5 | +0.035% | -0.043% | -0.034% | -0.026% | -0.007% | +0.099% |
 | 6 | +0.033% | -0.047% | -0.037% | -0.037% | -0.011% | +0.098% |
-| 7 | +0.033% | -0.051% | -0.048% | -0.079% | -0.024% | +0.100% |
-| 8 | +0.035% | -0.059% | -0.048% | -0.102% | -0.026% | +0.096% |
-| 9 | +0.032% | -0.055% | -0.053% | -0.162% | -0.027% | +0.093% |
-| 10 (highest incomes) | +0.049% | -0.059% | -0.009% | -0.284% | +0.035% | +0.113% |
-| All households | +0.040% | -0.046% | -0.022% | -0.094% | +0.005% | +0.101% |
-| **GDP, 10 yrs** | +0.038% | +0.023% | -0.030% | -0.135% | -0.023% | -0.023% |
-| **GDP in 2040-41** | +0.013% | +0.016% | +0.005% | -0.038% | -0.075% | -0.042% |
+| 7 | +0.033% | -0.051% | -0.048% | -0.078% | -0.024% | +0.100% |
+| 8 | +0.035% | -0.059% | -0.048% | -0.101% | -0.026% | +0.096% |
+| 9 | +0.032% | -0.055% | -0.053% | -0.160% | -0.027% | +0.093% |
+| 10 (highest incomes) | +0.049% | -0.059% | -0.009% | -0.282% | +0.035% | +0.113% |
+| All households | +0.040% | -0.046% | -0.022% | -0.087% | +0.005% | +0.101% |
+| **GDP, 10 yrs** | +0.038% | +0.023% | -0.030% | -0.127% | -0.023% | -0.023% |
+| **GDP in 2040-41** | +0.013% | +0.016% | +0.005% | -0.033% | -0.075% | -0.042% |
 <!-- /generated:cbp-levy-deciles -->
 
 - **On its own** (a lump-sum tax pays, with no distortion), the reform raises every decile's consumption, by 0.03% to 0.06%, and GDP by 0.038%.
 - **VAT** lowers every decile's consumption, the top half's most (0.04% to 0.06%), yet GDP still rises (+0.023%): of the taxes, it does least harm to hours worked.
 - **The basic rate** leaves deciles 1 to 3 better off and deciles 4 to 10 worse off, and lowers GDP (-0.030%).
-- **The higher rate** falls on the top: decile 10's consumption is 0.28% lower and decile 9's 0.16%, while deciles 1 to 4 barely move or gain. It lowers GDP most (-0.135%), as higher-rate taxpayers cut their hours.
+- **The higher rate** falls on the top: decile 10's consumption is 0.28% lower and decile 9's 0.16%. Deciles 1 to 3 gain (decile 1 pays none of it) and decile 4 barely moves. It lowers GDP most (-0.127%), as higher-rate taxpayers cut their hours.
 - **Borrowing for five years, then the basic rate,** leaves deciles 1 to 4 and 10 better off over ten years. GDP rises for five years, then falls as interest and the tax build up: -0.023% over ten years and -0.075% by 2040-41.
 - **Borrowing, then spending cuts,** raises every decile's consumption by about 0.1%, while GDP falls (-0.023% over ten years, -0.042% by 2040-41). The cuts are to public services: they count in GDP, but the model doesn't value them for households (see Caveats).
 

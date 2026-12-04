@@ -6,6 +6,7 @@ No figure in these tables is typed by hand. Each sits between ``<!-- generated:N
 ``outputs/cbp/higher_rate_*.csv`` (``calibrate_cbp_households.py``) and ``review/higher_rate_probe.csv``
 (``review/higher_rate_probe.py``); the funding matrix from ``review/financing_matrix.csv``
 (``review/financing_matrix.py``) and the Electricity Generator Levy's runs from ``outputs/cbp/egl_support_central.csv``.
+The levy reform's decile table in README.md is built from ``outputs/cbp/years_central.csv``.
 ``tests/test_doc_tables.py``
 checks the documents match the outputs. Figures in the prose around the tables are checked by hand.
 
@@ -660,6 +661,35 @@ def finance_risks() -> str:
     return table(header, rows)
 
 
+LEVY_DECILE_ROUTES = {  # run -> column: the levy reform's own effect, then each way of paying for it
+    "levies_off_bills__lump_sum": "Own effect (lump-sum tax)",
+    "levies_off_bills__vat": "VAT",
+    "levies_off_bills__income_tax": "Basic rate",
+    "levies_off_bills__higher_rate": "Higher rate",
+    "levies_off_bills__borrow_then_tax": "Borrow, then basic rate",
+    "levies_off_bills__borrow_then_cut": "Borrow, then spending cuts",
+}
+
+
+def levy_deciles_frame() -> pd.DataFrame:
+    """Each decile's consumption (cq_1 to cq_10) and aggregate consumption (c) under each way of paying for the levy
+    reform: % change from the baseline, average of 2029-30 to 2038-39. From outputs/cbp/years_central.csv."""
+    y = pd.read_csv(OUT / "years_central.csv")
+    first_ten = [f"{a}-{str(a + 1)[-2:]}" for a in range(2029, 2039)]
+    y = y[y["fiscal_year"].isin(first_ten) & y["scenario"].isin(LEVY_DECILE_ROUTES)]
+    columns = ["c"] + [f"cq_{j}" for j in range(1, 11)]
+    return y.groupby("scenario")[columns].mean().loc[list(LEVY_DECILE_ROUTES)]
+
+
+def levy_deciles() -> str:
+    """Taking the RO and FiT levies off bills: each income decile's consumption under each way of paying for it."""
+    m = levy_deciles_frame()
+    labels = {1: "1 (lowest incomes)", 10: "10 (highest incomes)"}
+    rows = [[labels.get(j, str(j)), *(pct(m.loc[run, f"cq_{j}"]) for run in m.index)] for j in range(1, 11)]
+    rows.append(["All households", *(pct(m.loc[run, "c"]) for run in m.index)])
+    return table(["Decile", *LEVY_DECILE_ROUTES.values()], rows)
+
+
 def packages_frame() -> pd.DataFrame:
     return pd.read_csv(REVIEW / "packages_cbp.csv").set_index("run").loc[list(PACKAGES)]
 
@@ -777,6 +807,7 @@ TABLES: dict[Path, dict[str, Callable[[], str]]] = {
         "cbp-ranges": ranges,
         "cbp-packages": packages_short,
         "cbp-model-choices": model_choices,
+        "cbp-levy-deciles": levy_deciles,
     },
     INTERVENTIONS: {
         "cbp-premium": premium,

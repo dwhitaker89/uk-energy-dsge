@@ -64,6 +64,7 @@ STEPS = [
     ("levy-reform", "review/ranges_cbp.py"),  # ranges and drivers from those runs (optional)
     ("levy-reform", "review/egl_bounds_cbp.py"),  # the levy route with hedging and a risk premium (optional)
     ("levy-reform", "write_cbp_tables.py"),  # the results tables in README.md and docs/, from the outputs
+    ("levy-reform", "write_cbp_charts.py"),  # the README's chart of the levy reform by decile (docs/img/)
 ]
 OPTIONAL_STEPS = {
     ("levy-reform", "review/sensitivity_cbp.py"),

@@ -118,6 +118,40 @@ Public lending's two rows differ only in whether markets count the public lender
 
 Five-year results, who pays in £bn a year, the gilt premium at its upper bound, and the full bill paths are in [docs/interventions.md](docs/interventions.md) and `models/levy-reform/outputs/cbp/`.
 
+### Households by income decile: who gains depends on who pays
+
+An example for one intervention: taking the RO and FiT levies off bills (1), paid for in each of the ways the model runs. Each cell is the % change in that income decile's consumption from the baseline, averaged over the ten years 2029-30 to 2038-39.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/levy-deciles-dark.svg">
+  <img src="docs/img/levy-deciles-light.svg" alt="Six small bar charts of each income decile's change in consumption when the RO and FiT levies come off bills, one for each way of paying for it. The figures are in the table below.">
+</picture>
+
+<!-- generated:cbp-levy-deciles -->
+| Decile | Own effect (lump-sum tax) | VAT | Basic rate | Higher rate | Borrow, then basic rate | Borrow, then spending cuts |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 (lowest incomes) | +0.059% | -0.017% | +0.045% | -0.009% | +0.063% | +0.110% |
+| 2 | +0.044% | -0.021% | +0.014% | +0.042% | +0.036% | +0.099% |
+| 3 | +0.047% | -0.040% | +0.002% | +0.024% | +0.023% | +0.098% |
+| 4 | +0.039% | -0.038% | -0.021% | -0.001% | +0.005% | +0.102% |
+| 5 | +0.035% | -0.043% | -0.034% | -0.026% | -0.007% | +0.099% |
+| 6 | +0.033% | -0.047% | -0.037% | -0.037% | -0.011% | +0.098% |
+| 7 | +0.033% | -0.051% | -0.048% | -0.079% | -0.024% | +0.100% |
+| 8 | +0.035% | -0.059% | -0.048% | -0.102% | -0.026% | +0.096% |
+| 9 | +0.032% | -0.055% | -0.053% | -0.162% | -0.027% | +0.093% |
+| 10 (highest incomes) | +0.049% | -0.059% | -0.009% | -0.284% | +0.035% | +0.113% |
+| All households | +0.040% | -0.046% | -0.022% | -0.094% | +0.005% | +0.101% |
+<!-- /generated:cbp-levy-deciles -->
+
+- **On its own** (a lump-sum tax pays, with no distortion), the reform raises every decile's consumption, by 0.03% to 0.06%.
+- **VAT** lowers every decile's consumption, the top half's most (0.04% to 0.06%).
+- **The basic rate** leaves deciles 1 to 3 better off and deciles 4 to 10 worse off.
+- **The higher rate** falls on the top: decile 10's consumption is 0.28% lower and decile 9's 0.16%, while deciles 1 to 4 barely move or gain.
+- **Borrowing for five years, then the basic rate,** leaves deciles 1 to 4 and 10 better off over ten years, but much of the cost comes later: by 2040-41 GDP is 0.075% lower.
+- **Borrowing, then spending cuts,** raises every decile's consumption by about 0.1%, but by shrinking public services, which the model doesn't value (see Caveats).
+
+`write_cbp_tables.py` and `write_cbp_charts.py` build the table and the chart from `models/levy-reform/outputs/cbp/years_central.csv`; every run and decile is there by fiscal year (`cq_1` to `cq_10`).
+
 **World price shocks.** The same model runs world gas and oil price shocks (`models/levy-reform/price_shocks.py`; results in `models/levy-reform/outputs/price_shocks/`). A 2026-style doubling of world gas prices for a year cuts consumption by about £7.0bn a year over two years in the 2035 economy of the interventions, against £9.6bn in today's (2025) economy, because gas sets the electricity price less often and less of it is imported. With 2022-style market fear pushing up the forward prices that set the price cap, the costs are £10.1bn and £13.4bn. A doubling of world oil prices costs more: £12.4bn a year in 2035 and £23.1bn today. A 10% rise in world gas prices costs about 0.012% of GDP over two years in 2035 and adds about £31 to a typical bill; with storage and flexibility cutting how often gas sets the price, about 0.010% and £28. A doubling is far outside the range where a linear model is accurate, so these figures are indicative. The 2022 back-cast (`backcast_2022.py`; `outputs/backcast_2022/scorecard.csv`) matches households' bills and CPI gas by construction, sets 2022's fall in industrial gas use and energy-intensive output, and reports the rest against the outturns.
 
 ## Caveats
@@ -163,6 +197,7 @@ uv run python -I models/levy-reform/review/higher_rate_probe.py # the higher-rat
 uv run python -I models/levy-reform/review/financing_matrix.py  # every intervention under every funding route
 uv run python -I models/levy-reform/review/finance_risks_cbp.py # cheaper finance: loan book counted as debt, a write-off
 uv run python -I models/levy-reform/write_cbp_tables.py         # the tables in this README and docs/
+uv run python -I models/levy-reform/write_cbp_charts.py         # the levy reform's decile chart (docs/img/)
 ```
 
 To refresh the data: `uv run python cli.py fetch` (downloads into `data/raw/` and stops with an error if any file differs from the vintage used), then `uv run python cli.py build`, then `run` and `validate`. Without uv: `python -m venv .venv`, activate it, `pip install -r requirements.txt` and `pip install -e .`, then drop `uv run` from the commands.
@@ -189,7 +224,9 @@ models/levy-reform/           the model, its calibration and its runs · methodo
   outputs/cbp/                      the interventions' results; outputs/price_shocks/ and outputs/backcast_2022/ the
                                     price shocks and the back-cast; the rest of outputs/ the calibration outputs
   review/                           sensitivities, funding routes, packages, model choices and ranges
-docs/                         interventions.md (the appraisal and full results), evidence-note.md (the evidence for each size)
+  write_cbp_tables.py, write_cbp_charts.py   the results tables in this README and docs/, and the decile chart
+docs/                         interventions.md (the appraisal and full results), evidence-note.md (the evidence for each size);
+                              img/ the README's chart, in light and dark versions
 data/raw/<source>/            downloads (not committed) and manifest.md: URL, date, licence, SHA-256
 data/processed/calibration/   the extracted inputs (small CSVs)
 validation/                   Dynare reference runs (dynare/) and locked outputs (_baselines/)

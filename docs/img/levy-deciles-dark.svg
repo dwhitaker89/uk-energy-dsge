@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title id="title">Taking the RO and FiT levies off bills: who gains depends on who pays</title>
+<desc id="desc">Each income decile's consumption, % change from the baseline, average of 2029-30 to 2038-39. Own effect (lump-sum tax): decile 1 +0.059%, decile 2 +0.044%, decile 3 +0.047%, decile 4 +0.039%, decile 5 +0.035%, decile 6 +0.033%, decile 7 +0.033%, decile 8 +0.035%, decile 9 +0.032%, decile 10 +0.049%, all households +0.040%; VAT: decile 1 −0.017%, decile 2 −0.021%, decile 3 −0.040%, decile 4 −0.038%, decile 5 −0.043%, decile 6 −0.047%, decile 7 −0.051%, decile 8 −0.059%, decile 9 −0.055%, decile 10 −0.059%, all households −0.046%; Basic rate of income tax: decile 1 +0.045%, decile 2 +0.014%, decile 3 +0.002%, decile 4 −0.021%, decile 5 −0.034%, decile 6 −0.037%, decile 7 −0.048%, decile 8 −0.048%, decile 9 −0.053%, decile 10 −0.009%, all households −0.022%; Higher rate of income tax: decile 1 −0.009%, decile 2 +0.042%, decile 3 +0.024%, decile 4 −0.001%, decile 5 −0.026%, decile 6 −0.037%, decile 7 −0.079%, decile 8 −0.102%, decile 9 −0.162%, decile 10 −0.284%, all households −0.094%; Borrow, then basic rate: decile 1 +0.063%, decile 2 +0.036%, decile 3 +0.023%, decile 4 +0.005%, decile 5 −0.007%, decile 6 −0.011%, decile 7 −0.024%, decile 8 −0.026%, decile 9 −0.027%, decile 10 +0.035%, all households +0.005%; Borrow, then spending cuts: decile 1 +0.110%, decile 2 +0.099%, decile 3 +0.098%, decile 4 +0.102%, decile 5 +0.099%, decile 6 +0.098%, decile 7 +0.100%, decile 8 +0.096%, decile 9 +0.093%, decile 10 +0.113%, all households +0.101%.</desc>
+<rect width="960" height="640" fill="#191919"/>
+<text x="16.0" y="30.0" font-size="17" fill="#efefef" text-anchor="start" font-weight="600">Taking the RO and FiT levies off bills: who gains depends on who pays</text>
+<text x="16.0" y="52.0" font-size="13" fill="#9c9c9c" text-anchor="start">Each income decile's consumption, % change from the baseline, average of 2029-30 to 2038-39</text>
+<rect x="16" y="74" width="12" height="12" rx="2" fill="#338ced"/>
+<text x="34.0" y="84.5" font-size="12" fill="#9c9c9c" text-anchor="start">Higher consumption</text>
+<rect x="183.6" y="74" width="12" height="12" rx="2" fill="#eb6263"/>
+<text x="201.6" y="84.5" font-size="12" fill="#9c9c9c" text-anchor="start">Lower consumption</text>
+<text x="64.0" y="120.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">Own effect (lump-sum tax)</text>
+<text x="64.0" y="136.0" font-size="12" fill="#9c9c9c" text-anchor="start">All households +0.040%</text>
+<line x1="64.0" x2="338.7" y1="298.6" y2="298.6" stroke="#303030"/>
+<text x="56.0" y="302.6" font-size="11" fill="#9c9c9c" text-anchor="end">−0.3%</text>
+<line x1="64.0" x2="338.7" y1="265.0" y2="265.0" stroke="#303030"/>
+<text x="56.0" y="269.0" font-size="11" fill="#9c9c9c" text-anchor="end">−0.2%</text>
+<line x1="64.0" x2="338.7" y1="231.4" y2="231.4" stroke="#303030"/>
+<text x="56.0" y="235.4" font-size="11" fill="#9c9c9c" text-anchor="end">−0.1%</text>
+<line x1="64.0" x2="338.7" y1="197.8" y2="197.8" stroke="#474747"/>
+<text x="56.0" y="201.8" font-size="11" fill="#9c9c9c" text-anchor="end">0%</text>
+<line x1="64.0" x2="338.7" y1="164.2" y2="164.2" stroke="#303030"/>
+<text x="56.0" y="168.2" font-size="11" fill="#9c9c9c" text-anchor="end">+0.1%</text>
+<path d="M68.7,197.8V182.1Q68.7,178.1 72.7,178.1H82.7Q86.7,178.1 86.7,182.1V197.8Z" fill="#338ced"/>
+<text x="77.7" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">1</text>
+<text x="68.7" y="172.1" font-size="11" fill="#efefef" text-anchor="start">+0.059%</text>
+<path d="M96.2,197.8V187.0Q96.2,183.0 100.2,183.0H110.2Q114.2,183.0 114.2,187.0V197.8Z" fill="#338ced"/>
+<text x="105.2" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">2</text>
+<path d="M123.7,197.8V186.0Q123.7,182.0 127.7,182.0H137.7Q141.7,182.0 141.7,186.0V197.8Z" fill="#338ced"/>
+<text x="132.7" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">3</text>
+<path d="M151.1,197.8V188.7Q151.1,184.7 155.1,184.7H165.1Q169.1,184.7 169.1,188.7V197.8Z" fill="#338ced"/>
+<text x="160.1" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">4</text>
+<path d="M178.6,197.8V189.9Q178.6,185.9 182.6,185.9H192.6Q196.6,185.9 196.6,189.9V197.8Z" fill="#338ced"/>
+<text x="187.6" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">5</text>
+<path d="M206.1,197.8V190.7Q206.1,186.7 210.1,186.7H220.1Q224.1,186.7 224.1,190.7V197.8Z" fill="#338ced"/>
+<text x="215.1" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">6</text>
+<path d="M233.5,197.8V190.7Q233.5,186.7 237.5,186.7H247.5Q251.5,186.7 251.5,190.7V197.8Z" fill="#338ced"/>
+<text x="242.5" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">7</text>
+<path d="M261.0,197.8V189.9Q261.0,185.9 265.0,185.9H275.0Q279.0,185.9 279.0,189.9V197.8Z" fill="#338ced"/>
+<text x="270.0" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">8</text>
+<path d="M288.5,197.8V190.9Q288.5,186.9 292.5,186.9H302.5Q306.5,186.9 306.5,190.9V197.8Z" fill="#338ced"/>
+<text x="297.5" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">9</text>
+<path d="M315.9,197.8V185.3Q315.9,181.3 319.9,181.3H329.9Q333.9,181.3 333.9,185.3V197.8Z" fill="#338ced"/>
+<text x="324.9" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">10</text>
+<text x="366.7" y="120.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">VAT</text>
+<text x="366.7" y="136.0" font-size="12" fill="#9c9c9c" text-anchor="start">All households −0.046%</text>
+<line x1="366.7" x2="641.3" y1="298.6" y2="298.6" stroke="#303030"/>
+<line x1="366.7" x2="641.3" y1="265.0" y2="265.0" stroke="#303030"/>
+<line x1="366.7" x2="641.3" y1="231.4" y2="231.4" stroke="#303030"/>
+<line x1="366.7" x2="641.3" y1="197.8" y2="197.8" stroke="#474747"/>
+<line x1="366.7" x2="641.3" y1="164.2" y2="164.2" stroke="#303030"/>
+<path d="M371.4,197.8V199.3Q371.4,203.3 375.4,203.3H385.4Q389.4,203.3 389.4,199.3V197.8Z" fill="#eb6263"/>
+<text x="380.4" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">1</text>
+<path d="M398.9,197.8V200.8Q398.9,204.8 402.9,204.8H412.9Q416.9,204.8 416.9,200.8V197.8Z" fill="#eb6263"/>
+<text x="407.9" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">2</text>
+<path d="M426.3,197.8V207.2Q426.3,211.2 430.3,211.2H440.3Q444.3,211.2 444.3,207.2V197.8Z" fill="#eb6263"/>
+<text x="435.3" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">3</text>
+<path d="M453.8,197.8V206.5Q453.8,210.5 457.8,210.5H467.8Q471.8,210.5 471.8,206.5V197.8Z" fill="#eb6263"/>
+<text x="462.8" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">4</text>
+<path d="M481.3,197.8V208.0Q481.3,212.0 485.3,212.0H495.3Q499.3,212.0 499.3,208.0V197.8Z" fill="#eb6263"/>
+<text x="490.3" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">5</text>
+<path d="M508.7,197.8V209.7Q508.7,213.7 512.7,213.7H522.7Q526.7,213.7 526.7,209.7V197.8Z" fill="#eb6263"/>
+<text x="517.7" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">6</text>
+<path d="M536.2,197.8V210.7Q536.2,214.7 540.2,214.7H550.2Q554.2,214.7 554.2,210.7V197.8Z" fill="#eb6263"/>
+<text x="545.2" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">7</text>
+<path d="M563.7,197.8V213.6Q563.7,217.6 567.7,217.6H577.7Q581.7,217.6 581.7,213.6V197.8Z" fill="#eb6263"/>
+<text x="572.7" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">8</text>
+<text x="572.7" y="232.6" font-size="11" fill="#efefef" text-anchor="middle">−0.059%</text>
+<path d="M591.1,197.8V212.2Q591.1,216.2 595.1,216.2H605.1Q609.1,216.2 609.1,212.2V197.8Z" fill="#eb6263"/>
+<text x="600.1" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">9</text>
+<path d="M618.6,197.8V213.4Q618.6,217.4 622.6,217.4H632.6Q636.6,217.4 636.6,213.4V197.8Z" fill="#eb6263"/>
+<text x="627.6" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">10</text>
+<text x="669.3" y="120.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">Basic rate of income tax</text>
+<text x="669.3" y="136.0" font-size="12" fill="#9c9c9c" text-anchor="start">All households −0.022%</text>
+<line x1="669.3" x2="944.0" y1="298.6" y2="298.6" stroke="#303030"/>
+<line x1="669.3" x2="944.0" y1="265.0" y2="265.0" stroke="#303030"/>
+<line x1="669.3" x2="944.0" y1="231.4" y2="231.4" stroke="#303030"/>
+<line x1="669.3" x2="944.0" y1="197.8" y2="197.8" stroke="#474747"/>
+<line x1="669.3" x2="944.0" y1="164.2" y2="164.2" stroke="#303030"/>
+<path d="M674.1,197.8V186.5Q674.1,182.5 678.1,182.5H688.1Q692.1,182.5 692.1,186.5V197.8Z" fill="#338ced"/>
+<text x="683.1" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">1</text>
+<path d="M701.5,197.8V197.0Q701.5,193.0 705.5,193.0H715.5Q719.5,193.0 719.5,197.0V197.8Z" fill="#338ced"/>
+<text x="710.5" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">2</text>
+<path d="M729.0,197.8V197.8Q729.0,197.2 729.6,197.2H746.4Q747.0,197.2 747.0,197.8V197.8Z" fill="#338ced"/>
+<text x="738.0" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">3</text>
+<path d="M756.5,197.8V201.0Q756.5,205.0 760.5,205.0H770.5Q774.5,205.0 774.5,201.0V197.8Z" fill="#eb6263"/>
+<text x="765.5" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">4</text>
+<path d="M783.9,197.8V205.3Q783.9,209.3 787.9,209.3H797.9Q801.9,209.3 801.9,205.3V197.8Z" fill="#eb6263"/>
+<text x="792.9" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">5</text>
+<path d="M811.4,197.8V206.1Q811.4,210.1 815.4,210.1H825.4Q829.4,210.1 829.4,206.1V197.8Z" fill="#eb6263"/>
+<text x="820.4" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">6</text>
+<path d="M838.9,197.8V210.0Q838.9,214.0 842.9,214.0H852.9Q856.9,214.0 856.9,210.0V197.8Z" fill="#eb6263"/>
+<text x="847.9" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">7</text>
+<path d="M866.3,197.8V209.8Q866.3,213.8 870.3,213.8H880.3Q884.3,213.8 884.3,209.8V197.8Z" fill="#eb6263"/>
+<text x="875.3" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">8</text>
+<path d="M893.8,197.8V211.6Q893.8,215.6 897.8,215.6H907.8Q911.8,215.6 911.8,211.6V197.8Z" fill="#eb6263"/>
+<text x="902.8" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">9</text>
+<text x="902.8" y="230.6" font-size="11" fill="#efefef" text-anchor="middle">−0.053%</text>
+<path d="M921.3,197.8V197.8Q921.3,200.7 924.2,200.7H936.4Q939.3,200.7 939.3,197.8V197.8Z" fill="#eb6263"/>
+<text x="930.3" y="327.0" font-size="11" fill="#9c9c9c" text-anchor="middle">10</text>
+<text x="64.0" y="374.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">Higher rate of income tax</text>
+<text x="64.0" y="390.0" font-size="12" fill="#9c9c9c" text-anchor="start">All households −0.094%</text>
+<line x1="64.0" x2="338.7" y1="552.6" y2="552.6" stroke="#303030"/>
+<text x="56.0" y="556.6" font-size="11" fill="#9c9c9c" text-anchor="end">−0.3%</text>
+<line x1="64.0" x2="338.7" y1="519.0" y2="519.0" stroke="#303030"/>
+<text x="56.0" y="523.0" font-size="11" fill="#9c9c9c" text-anchor="end">−0.2%</text>
+<line x1="64.0" x2="338.7" y1="485.4" y2="485.4" stroke="#303030"/>
+<text x="56.0" y="489.4" font-size="11" fill="#9c9c9c" text-anchor="end">−0.1%</text>
+<line x1="64.0" x2="338.7" y1="451.8" y2="451.8" stroke="#474747"/>
+<text x="56.0" y="455.8" font-size="11" fill="#9c9c9c" text-anchor="end">0%</text>
+<line x1="64.0" x2="338.7" y1="418.2" y2="418.2" stroke="#303030"/>
+<text x="56.0" y="422.2" font-size="11" fill="#9c9c9c" text-anchor="end">+0.1%</text>
+<path d="M68.7,451.8V451.8Q68.7,454.8 71.8,454.8H83.7Q86.7,454.8 86.7,451.8V451.8Z" fill="#eb6263"/>
+<text x="77.7" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">1</text>
+<path d="M96.2,451.8V441.7Q96.2,437.7 100.2,437.7H110.2Q114.2,437.7 114.2,441.7V451.8Z" fill="#338ced"/>
+<text x="105.2" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">2</text>
+<path d="M123.7,451.8V447.8Q123.7,443.8 127.7,443.8H137.7Q141.7,443.8 141.7,447.8V451.8Z" fill="#338ced"/>
+<text x="132.7" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">3</text>
+<path d="M151.1,451.8V451.8Q151.1,452.3 151.6,452.3H168.6Q169.1,452.3 169.1,451.8V451.8Z" fill="#eb6263"/>
+<text x="160.1" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">4</text>
+<path d="M178.6,451.8V456.6Q178.6,460.6 182.6,460.6H192.6Q196.6,460.6 196.6,456.6V451.8Z" fill="#eb6263"/>
+<text x="187.6" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">5</text>
+<path d="M206.1,451.8V460.2Q206.1,464.2 210.1,464.2H220.1Q224.1,464.2 224.1,460.2V451.8Z" fill="#eb6263"/>
+<text x="215.1" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">6</text>
+<path d="M233.5,451.8V474.4Q233.5,478.4 237.5,478.4H247.5Q251.5,478.4 251.5,474.4V451.8Z" fill="#eb6263"/>
+<text x="242.5" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">7</text>
+<path d="M261.0,451.8V482.1Q261.0,486.1 265.0,486.1H275.0Q279.0,486.1 279.0,482.1V451.8Z" fill="#eb6263"/>
+<text x="270.0" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">8</text>
+<path d="M288.5,451.8V502.1Q288.5,506.1 292.5,506.1H302.5Q306.5,506.1 306.5,502.1V451.8Z" fill="#eb6263"/>
+<text x="297.5" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">9</text>
+<path d="M315.9,451.8V543.1Q315.9,547.1 319.9,547.1H329.9Q333.9,547.1 333.9,543.1V451.8Z" fill="#eb6263"/>
+<text x="324.9" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">10</text>
+<text x="333.9" y="562.1" font-size="11" fill="#efefef" text-anchor="end">−0.284%</text>
+<text x="366.7" y="374.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">Borrow, then basic rate</text>
+<text x="366.7" y="390.0" font-size="12" fill="#9c9c9c" text-anchor="start">All households +0.005%</text>
+<line x1="366.7" x2="641.3" y1="552.6" y2="552.6" stroke="#303030"/>
+<line x1="366.7" x2="641.3" y1="519.0" y2="519.0" stroke="#303030"/>
+<line x1="366.7" x2="641.3" y1="485.4" y2="485.4" stroke="#303030"/>
+<line x1="366.7" x2="641.3" y1="451.8" y2="451.8" stroke="#474747"/>
+<line x1="366.7" x2="641.3" y1="418.2" y2="418.2" stroke="#303030"/>
+<path d="M371.4,451.8V434.4Q371.4,430.4 375.4,430.4H385.4Q389.4,430.4 389.4,434.4V451.8Z" fill="#338ced"/>
+<text x="380.4" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">1</text>
+<text x="371.4" y="424.4" font-size="11" fill="#efefef" text-anchor="start">+0.063%</text>
+<path d="M398.9,451.8V443.8Q398.9,439.8 402.9,439.8H412.9Q416.9,439.8 416.9,443.8V451.8Z" fill="#338ced"/>
+<text x="407.9" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">2</text>
+<path d="M426.3,451.8V448.1Q426.3,444.1 430.3,444.1H440.3Q444.3,444.1 444.3,448.1V451.8Z" fill="#338ced"/>
+<text x="435.3" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">3</text>
+<path d="M453.8,451.8V451.8Q453.8,450.0 455.5,450.0H470.1Q471.8,450.0 471.8,451.8V451.8Z" fill="#338ced"/>
+<text x="462.8" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">4</text>
+<path d="M481.3,451.8V451.8Q481.3,454.2 483.7,454.2H496.8Q499.3,454.2 499.3,451.8V451.8Z" fill="#eb6263"/>
+<text x="490.3" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">5</text>
+<path d="M508.7,451.8V451.8Q508.7,455.4 512.3,455.4H523.1Q526.7,455.4 526.7,451.8V451.8Z" fill="#eb6263"/>
+<text x="517.7" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">6</text>
+<path d="M536.2,451.8V455.9Q536.2,459.9 540.2,459.9H550.2Q554.2,459.9 554.2,455.9V451.8Z" fill="#eb6263"/>
+<text x="545.2" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">7</text>
+<path d="M563.7,451.8V456.6Q563.7,460.6 567.7,460.6H577.7Q581.7,460.6 581.7,456.6V451.8Z" fill="#eb6263"/>
+<text x="572.7" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">8</text>
+<path d="M591.1,451.8V457.0Q591.1,461.0 595.1,461.0H605.1Q609.1,461.0 609.1,457.0V451.8Z" fill="#eb6263"/>
+<text x="600.1" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">9</text>
+<path d="M618.6,451.8V444.0Q618.6,440.0 622.6,440.0H632.6Q636.6,440.0 636.6,444.0V451.8Z" fill="#338ced"/>
+<text x="627.6" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">10</text>
+<text x="669.3" y="374.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">Borrow, then spending cuts</text>
+<text x="669.3" y="390.0" font-size="12" fill="#9c9c9c" text-anchor="start">All households +0.101%</text>
+<line x1="669.3" x2="944.0" y1="552.6" y2="552.6" stroke="#303030"/>
+<line x1="669.3" x2="944.0" y1="519.0" y2="519.0" stroke="#303030"/>
+<line x1="669.3" x2="944.0" y1="485.4" y2="485.4" stroke="#303030"/>
+<line x1="669.3" x2="944.0" y1="451.8" y2="451.8" stroke="#474747"/>
+<line x1="669.3" x2="944.0" y1="418.2" y2="418.2" stroke="#303030"/>
+<path d="M674.1,451.8V418.7Q674.1,414.7 678.1,414.7H688.1Q692.1,414.7 692.1,418.7V451.8Z" fill="#338ced"/>
+<text x="683.1" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">1</text>
+<path d="M701.5,451.8V422.6Q701.5,418.6 705.5,418.6H715.5Q719.5,418.6 719.5,422.6V451.8Z" fill="#338ced"/>
+<text x="710.5" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">2</text>
+<path d="M729.0,451.8V422.8Q729.0,418.8 733.0,418.8H743.0Q747.0,418.8 747.0,422.8V451.8Z" fill="#338ced"/>
+<text x="738.0" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">3</text>
+<path d="M756.5,451.8V421.6Q756.5,417.6 760.5,417.6H770.5Q774.5,417.6 774.5,421.6V451.8Z" fill="#338ced"/>
+<text x="765.5" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">4</text>
+<path d="M783.9,451.8V422.4Q783.9,418.4 787.9,418.4H797.9Q801.9,418.4 801.9,422.4V451.8Z" fill="#338ced"/>
+<text x="792.9" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">5</text>
+<path d="M811.4,451.8V423.0Q811.4,419.0 815.4,419.0H825.4Q829.4,419.0 829.4,423.0V451.8Z" fill="#338ced"/>
+<text x="820.4" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">6</text>
+<path d="M838.9,451.8V422.1Q838.9,418.1 842.9,418.1H852.9Q856.9,418.1 856.9,422.1V451.8Z" fill="#338ced"/>
+<text x="847.9" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">7</text>
+<path d="M866.3,451.8V423.6Q866.3,419.6 870.3,419.6H880.3Q884.3,419.6 884.3,423.6V451.8Z" fill="#338ced"/>
+<text x="875.3" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">8</text>
+<path d="M893.8,451.8V424.4Q893.8,420.4 897.8,420.4H907.8Q911.8,420.4 911.8,424.4V451.8Z" fill="#338ced"/>
+<text x="902.8" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">9</text>
+<path d="M921.3,451.8V417.8Q921.3,413.8 925.3,413.8H935.3Q939.3,413.8 939.3,417.8V451.8Z" fill="#338ced"/>
+<text x="930.3" y="581.0" font-size="11" fill="#9c9c9c" text-anchor="middle">10</text>
+<text x="939.3" y="407.8" font-size="11" fill="#efefef" text-anchor="end">+0.113%</text>
+<text x="64.0" y="628.0" font-size="12" fill="#9c9c9c" text-anchor="start">Income decile: 1 has the lowest incomes, 10 the highest</text>
+<text x="944.0" y="628.0" font-size="12" fill="#9c9c9c" text-anchor="end">Source: models/levy-reform/outputs/cbp/years_central.csv</text>
+</svg>

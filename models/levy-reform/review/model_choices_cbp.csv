@@ -1,0 +1,9 @@
+run,label,central,gdp_bank_rule,half_hours_response,loans_counted_as_debt,grid_catches_up_2032,grid_never_catches_up
+network_on_time__vat,3 Network on time,0.011168,0.007229,,,0.005487,0.032601
+cheaper_finance__vat,2 Cheaper finance,0.023710,0.014770,,-0.177974,,
+storage__vat,4 Storage,0.007097,0.004886,,,,
+levies_off_bills__vat,1 Levies (VAT),0.022992,0.010944,,,,
+levies_off_bills__income_tax,1 Levies (basic rate),-0.029695,-0.019561,0.010838,,,
+levies_off_bills__higher_rate,1 Levies (higher rate),-0.134698,-0.068209,-0.033616,,,
+package_system_costs,Package: cut what the system costs,0.030572,0.019184,,-0.171112,0.024891,0.052005
+package_all,Package: all four (levies paid by VAT),0.053564,0.030128,,-0.148120,0.047883,0.074997

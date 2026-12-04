@@ -1,0 +1,102 @@
+{
+ "calibration/calibrate.py": {
+  "code_hash": "0b3d9efa0ac4",
+  "ran_at": "2026-12-04 10:09"
+ },
+ "levy-reform/calibrate_households.py": {
+  "code_hash": "1f845fd24bba",
+  "ran_at": "2026-12-04 10:09"
+ },
+ "levy-reform/calibrate_sectors.py": {
+  "code_hash": "86c5b8cd5251",
+  "ran_at": "2026-12-04 10:10"
+ },
+ "levy-reform/calibrate_finance.py": {
+  "code_hash": "bddbcf082091",
+  "ran_at": "2026-12-04 10:10"
+ },
+ "levy-reform/calibrate_mix.py": {
+  "code_hash": "f347c2af50ff",
+  "ran_at": "2026-12-04 10:09"
+ },
+ "levy-reform/calibrate_demand.py": {
+  "code_hash": "7eb897e3a98f",
+  "ran_at": "2026-12-04 10:09"
+ },
+ "levy-reform/calibrate_supply.py": {
+  "code_hash": "eea45e975b1c",
+  "ran_at": "2026-12-04 10:09"
+ },
+ "levy-reform/calibrate_retail.py": {
+  "code_hash": "e2690a75012e",
+  "ran_at": "2026-12-04 10:09"
+ },
+ "levy-reform/calibrate_switching.py": {
+  "code_hash": "b69a1b929590",
+  "ran_at": "2026-12-04 10:10"
+ },
+ "levy-reform/calibrate_eii_cbp.py": {
+  "code_hash": "e189bc54a6d7",
+  "ran_at": "2026-12-04 10:11"
+ },
+ "levy-reform/calibrate_cbp_households.py": {
+  "code_hash": "879a28a81bcf",
+  "ran_at": "2026-12-04 10:14"
+ },
+ "levy-reform/build_flex_block.py": {
+  "code_hash": "426bc1c8d54b",
+  "ran_at": "2026-12-04 10:14"
+ },
+ "levy-reform/run_cbp.py": {
+  "code_hash": "e07ff5294e2b",
+  "ran_at": "2026-12-04 13:48"
+ },
+ "levy-reform/review/sensitivity_cbp.py": {
+  "code_hash": "00cc275e8a59",
+  "ran_at": "2026-12-04 10:55"
+ },
+ "levy-reform/review/ranges_cbp.py": {
+  "code_hash": "6a37ac93607b",
+  "ran_at": "2026-12-04 13:49"
+ },
+ "levy-reform/write_cbp_tables.py": {
+  "code_hash": "a58998f40391",
+  "ran_at": "2026-12-04 13:51"
+ },
+ "levy-reform/review/higher_rate_probe.py": {
+  "code_hash": "4c495360665f",
+  "ran_at": "2026-12-04 10:58"
+ },
+ "levy-reform/review/financing_matrix.py": {
+  "code_hash": "350d26160695",
+  "ran_at": "2026-12-04 11:05"
+ },
+ "levy-reform/review/finance_risks_cbp.py": {
+  "code_hash": "fd55f3efa7c6",
+  "ran_at": "2026-12-04 11:09"
+ },
+ "levy-reform/review/packages_cbp.py": {
+  "code_hash": "bab1737ef311",
+  "ran_at": "2026-12-04 11:10"
+ },
+ "levy-reform/review/model_choices_cbp.py": {
+  "code_hash": "b0777e88430d",
+  "ran_at": "2026-12-04 13:49"
+ },
+ "levy-reform/review/egl_bounds_cbp.py": {
+  "code_hash": "095cb73cfeb9",
+  "ran_at": "2026-12-04 13:51"
+ },
+ "levy-reform/check_eii_europe.py": {
+  "code_hash": "7cfedffa597b",
+  "ran_at": "2026-12-04 10:10"
+ },
+ "levy-reform/backcast_2022.py": {
+  "code_hash": "15310876e7bf",
+  "ran_at": "2026-12-04 10:28"
+ },
+ "levy-reform/price_shocks.py": {
+  "code_hash": "095d4f222f1e",
+  "ran_at": "2026-12-04 10:36"
+ }
+}

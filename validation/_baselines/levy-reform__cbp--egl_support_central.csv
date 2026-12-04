@@ -1,0 +1,6 @@
+case,label,gdp_2y_pct,consumption_2y_pct,d1_consumption_2y_pct,d10_consumption_2y_pct,bill_dual_fuel_2y_gbp,levy_receipts_2y_gbp_m,paid_by_overseas_owners_2y_gbp_m,bill_support_2y_gbp_m,debt_2y_pct_gdp,debt_5y_pct_gdp,low_carbon_capacity_2y_pct,low_carbon_capacity_5y_pct,generators_excess_returns_2y_gbp_m,pw_min_pct,stable_roots,variables
+egl_support,Levy recycled as bill support,-0.00802,-0.02154,-0.02676,-0.01578,17.54447,430.03881,344.03105,430.03881,0.02198,0.02579,0.06067,0.07807,366.73421,0.04450,762,762
+no_support,No support,-0.01187,-0.03801,-0.05345,-0.02529,30.97465,0.00000,0.00000,0.00000,0.03003,0.03034,0.06180,0.08043,794.60367,0.04385,762,762
+borrowed_support,"Same support, paid by borrowing",-0.00824,-0.02457,-0.02974,-0.01739,17.57818,0.00000,0.00000,430.03881,0.04370,0.05552,0.06137,0.07923,797.75490,0.04564,762,762
+egl_only,"Levy, no support (borrowing falls)",-0.01166,-0.03504,-0.05053,-0.02372,30.94159,422.69289,338.15431,0.00000,0.00868,0.00113,0.06111,0.07929,370.94617,0.04274,762,762
+egl_support_new_in_scope,"Levy recycled as bill support, new stations in scope",-0.00776,-0.02128,-0.02660,-0.01547,17.54140,430.08528,344.06822,430.08528,0.02191,0.02566,0.03128,0.04229,367.08456,0.05958,762,762

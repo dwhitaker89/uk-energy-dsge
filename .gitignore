@@ -1,0 +1,35 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+node_modules/
+dashboard/dist/
+dashboard/public/model.json
+*.log
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Raw downloads are not committed: `python cli.py fetch` gets them (see each manifest.md)
+data/raw/*/*
+!data/raw/*/manifest.md
+# hand-compiled figures cannot be downloaded again, so they are committed
+!data/raw/electricity-market-2026/*.csv
+!data/raw/levy-costs-2026/*.csv
+!data/raw/household-evidence-2026/*.csv
+!data/raw/clean-finance-2026/*.csv
+!data/raw/clean-power-2030/*.csv
+!data/raw/fes-2035/*.csv
+!data/raw/clean-supply-2026/*.csv
+!data/raw/hmrc-income-tax-2026/*.csv
+
+# Dynare and Octave build files, made when run_dynare.m runs in models/levy-reform
+models/**/+*/
+models/levy-reform/uk_energy_dsge/
+*.mat
+validation/dynare/*.png
+!data/raw/retail-energy-2026/*.csv
+!data/raw/backcast-2022/*.csv
+!data/raw/cap-and-switching-2026/*.csv

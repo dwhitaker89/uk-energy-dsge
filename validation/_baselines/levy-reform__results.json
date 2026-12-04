@@ -1,0 +1,219 @@
+{
+ "schema": "results/v1",
+ "mechanism": "levy-reform",
+ "label": "UK energy DSGE: four energy-market interventions, by how they are paid for",
+ "headline": {
+  "value": 0.0112,
+  "units": "% change in GDP, average of 2029-30 to 2038-39",
+  "label": "The network on time (a year's slip avoided until 2035), VAT steadying debt"
+ },
+ "units": "% change in GDP, average of 2029-30 to 2038-39",
+ "scenarios": {
+  "central": {
+   "value": 0.0112,
+   "run": "network_on_time__vat"
+  },
+  "levies_off_bills_vat": {
+   "value": 0.023,
+   "run": "levies_off_bills__vat"
+  },
+  "levies_off_bills_own_effect": {
+   "value": 0.0384,
+   "run": "levies_off_bills__lump_sum"
+  },
+  "cheaper_finance": {
+   "value": 0.0237,
+   "run": "cheaper_finance__vat"
+  },
+  "storage": {
+   "value": 0.0071,
+   "run": "storage__vat"
+  }
+ },
+ "key_parameters": [
+  {
+   "name": "fcon",
+   "label": "Network on time",
+   "value": 0.0176,
+   "units": "share of electricity output",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "dcon",
+   "label": "Network on time",
+   "value": -0.0023,
+   "units": "share of retail electricity prices",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "rdel",
+   "label": "Network on time",
+   "value": 0.0408,
+   "units": "log points of the rental rate on new clean capacity",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "dnet",
+   "label": "Network on time",
+   "value": 0.0022,
+   "units": "share of retail electricity prices",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "ncatch",
+   "label": "Network on time",
+   "value": 2035.0,
+   "units": "year the grid catches up (from April)",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "fstor",
+   "label": "Storage",
+   "value": 0.021,
+   "units": "share of electricity output",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "dstor",
+   "label": "Storage",
+   "value": 0.0098,
+   "units": "share of retail electricity prices",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "fstorf",
+   "label": "Storage",
+   "value": 0.6,
+   "units": "share",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "dg_storage",
+   "label": "Storage",
+   "value": 0.65,
+   "units": "share of extra clean output displacing gas",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "nfix",
+   "label": "Network on time",
+   "value": 0.98,
+   "units": "share of dnet",
+   "is_assumption": true,
+   "signed_off": true
+  },
+  {
+   "name": "wnfix",
+   "label": "Network on time",
+   "value": 0.388,
+   "units": "share of the fixed charges",
+   "is_assumption": true,
+   "signed_off": true
+  }
+ ],
+ "status": "draft",
+ "generated": "2026-12-04",
+ "methodology": "methodology.md",
+ "sense_checks": [
+  {
+   "check": "Blanchard-Kahn holds in run lump_sum",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run income_tax",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run higher_rate",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run borrow_then_tax",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run borrow_then_cut",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run borrow_then_tax (premium 4bp)",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run borrow_then_cut (premium 4bp)",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run cheaper_finance central",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run network_on_time__vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run storage__vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run rdel__vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run fcon__vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run dcon__vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run dnet__vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run wcon__vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run fstor__vat",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Blanchard-Kahn holds in run dstor__vat",
+   "status": "pass",
+   "critical": true
+  }
+ ],
+ "outputs_status": "central"
+}

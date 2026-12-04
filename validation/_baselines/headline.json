@@ -1,0 +1,16 @@
+{
+ "locked_from_build": "2026-12-04",
+ "mechanism": "levy-reform",
+ "headline": {
+  "value": 0.0112,
+  "units": "% change in GDP, average of 2029-30 to 2038-39",
+  "label": "The network on time (a year's slip avoided until 2035), VAT steadying debt"
+ },
+ "scenarios": {
+  "central": 0.0112,
+  "levies_off_bills_vat": 0.023,
+  "levies_off_bills_own_effect": 0.0384,
+  "cheaper_finance": 0.0237,
+  "storage": 0.0071
+ }
+}

@@ -1,0 +1,32 @@
+measure,outturn_source,outturn,kind,role,central,central_verdict,with_oil,with_oil_verdict,own_forwards,own_forwards_verdict
+"Household gas bill, 2021 Q1 to 2023 Q1 (%)","Ofgem cap, gas, before support (target)",373.19,target,calibration,371.71,close,371.71,close,211.9,same order
+"Household gas bill, path gap 2021-23 (log points x 100)","Ofgem cap, gas",0.0,gap,calibration,0.28,close,0.28,close,20.82,same order
+"Household electricity bill, 2021 Q1 to 2023 Q1 (%)","Ofgem cap, electricity, before support (target)",263.61,target,calibration,262.52,close,264.22,close,120.99,same order
+"Household electricity bill, path gap 2021-23 (log points x 100)","Ofgem cap, electricity",0.0,gap,calibration,0.36,close,0.49,close,21.2,same order
+"CPI gas, 2021 Q1 to 2023 Q1 (%)","ONS CPI gas index, as paid (target)",194.07,target,calibration,195.04,close,195.04,close,95.08,same order
+"CPI gas, path gap 2021-23 (log points x 100)",ONS CPI gas index,0.0,gap,calibration,0.7,close,0.7,close,20.42,same order
+"CPI electricity, 2021 Q1 to 2023 Q1 (%)","ONS CPI electricity index, as paid",98.76,test,consistency,96.54,close,97.46,close,19.81,far off
+"CPI electricity, path gap 2021-23 (log points x 100)",ONS CPI electricity index,0.0,gap,consistency,0.79,close,0.89,close,21.24,same order
+"Dual fuel bill, 2021 Q1 to 2023 Q1 (%)","Ofgem headline cap before the EPG (£1,042 to £4,279)",310.65,test,consistency,301.42,close,302.57,close,152.52,same order
+"Business gas price, 2021 Q1 to 2023 Q1 (%)",DESNZ non-domestic average (2.50p to 7.18p),187.2,test,test,152.71,close,152.71,close,152.71,close
+"Household gas use, 2022 Q4 on a year earlier (%)",Energy Trends: -15%,-15.0,test,test,-17.5,close,-18.56,close,-9.44,same order
+"Industrial gas use, 2022 Q4 on a year earlier (%)",Energy Trends: -7.1%,-7.1,test,test,-7.12,close,-7.58,close,-7.08,close
+"Household gas use, 2022 on 2021 (%)",Energy Trends: -19% (record warm year as well as prices),-19.0,test,test,-13.37,close,-17.36,close,-13.57,close
+"Industrial gas use, 2022 on 2021 (%)",Energy Trends: -8.2% (target),-8.2,target,calibration,-8.21,close,-8.64,close,-8.25,close
+"Energy-intensive output, 2021 Q1 to 2024 Q4 (%)","ONS real GVA, four EII groups",-33.6,test,test,-11.05,far off,-11.39,same order,-11.25,same order
+Energy-intensive output less other output (pp),"ONS: EII less other manufacturing (UK; the calibration targets the European mean, -11%)",-27.4,test,test,-11.0,same order,-11.49,same order,-11.0,same order
+"CPI inflation, peak effect (pp)","BoE: energy direct (~4pp) and indirect (~0.75pp), 2022 Q3 (context)",4.75,context,context,2.04,same order,2.07,same order,1.46,far off
+"CPI inflation, peak effect (pp)",CPI peak less the 2% target (all causes),9.1,share,share of all causes,2.04,explains 22%,2.07,explains 23%,1.46,explains 16%
+"Bank Rate, peak rise (pp)",0.1% to 5.25% (all causes),5.15,share,share of all causes,1.57,explains 30%,2.25,explains 44%,1.24,explains 24%
+"GDP, 2022-23 average (%)",OBR rule of thumb: up to -0.1% per 10% gas rise (potential output),-1.08,upper,test,-0.47,44% of the upper end,-0.65,61% of the upper end,-0.38,36% of the upper end
+"Consumption, 2022-23 average (%)",,,extra,diagnostic,-1.331,,-1.792,,-1.018,
+"GDP, trough (%)",,,extra,diagnostic,-0.662,,-0.859,,-0.571,
+"Extra gas and oil import bill, 2022 Q3 (% of GDP)",,,extra,diagnostic,0.916,,1.558,,0.913,
+"Same, at price levels rather than logs (% of GDP)",,,extra,diagnostic,2.606,,3.372,,2.603,
+"Consumption, poorest tenth, 2022-23 (%)",,,extra,diagnostic,-2.426,,-2.831,,-1.716,
+"Consumption, richest tenth, 2022-23 (%)",,,extra,diagnostic,-0.686,,-0.909,,-0.583,
+CPI effect peaks in,,,extra,diagnostic,2023Q1,,2022Q4,,2022Q3,
+"CPI inflation, peak effect, measured the ONS way (pp, diagnostic)",,,extra,diagnostic,3.289,,3.347,,2.29,
+"Same, peaks in",,,extra,diagnostic,2023Q1,,2022Q4,,2022Q3,
+"Forward premium on the cap's gas cost, largest 2021-23 (log points x 100)",,,extra,diagnostic,60.385,,60.36,,0.0,
+"Same, generation cost",,,extra,diagnostic,92.773,,93.668,,0.0,

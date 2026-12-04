@@ -1,0 +1,14 @@
+parameter,value,unrounded,value_in_mod_file,checked,source,calculation
+psie,0.0586,0.05860675594,0.0586,True,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)","household spending on refined products, electricity and gas / total excl. imputed rent"
+psip,0.4556,0.4556432717,0.4556,True,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",refined products / household energy
+psig,0.2133,0.2133184336,0.2133,True,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",gas / household energy
+psinp,0.453,0.4529845076,0.453,True,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",refined products bought by non-energy industries / their energy purchases
+psing,0.1289,0.1289100426,0.1289,True,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",gas bought by non-energy industries / their energy purchases
+alphaq,0.0324,0.03244145346,0.0324,True,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)","energy / (revenue - revenue/eta), non-energy industries"
+alphakq,0.2075,0.2075061447,0.2075,True,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",(operating surplus + production taxes - revenue/eta) / (costs - energy)
+alphab,0.2957,0.2956712143,0.2957,True,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",non-energy imports / (costs - energy)
+alphaku,0.6168,0.6168302383,0.8017,False,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",1 - alphahu - gas share of electricity output
+alphahu,0.0826,0.0825804583,0.1073,False,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)","compensation of employees / output net of own use, industry D351"
+mg_share,0.48,0.4779019642,0.48,True,"DESNZ, DUKES 2026 Table 4.1.1 (natural gas), 2023-25 average","(imports - exports) / total consumption, 2023-25 average, 2 decimal places"
+mo_share,0.54,0.5387171035,0.54,True,"DESNZ, DUKES 2026 Table 3.1.1 (oil), 2023-25 average","-(total net exports) / inland deliveries, 2023-25 average, 2 decimal places"
+Govbar,0.1706,0.1706423569,0.1711,False,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",solves the model's steady state for a 2024 government share of GDP (excl. owner-occupied housing)

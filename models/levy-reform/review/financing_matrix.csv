@@ -1,0 +1,23 @@
+intervention,route,case,source,gdp_5y_pct,gdp_10y_pct,gdp_2040_41_pct,consumption_10y_pct,d1_consumption_10y_pct,d10_consumption_10y_pct,tax_change_5y_gbp_m,gdp_10y_gbp_bn,gdp_per_pound_of_cost_pence,levy_cost_10y_gbp_bn
+levies_off_bills,lump_sum,central,run_cbp.py,0.0504634,0.0384201,0.0127043,0.0404124,0.0585925,0.0488441,5827.2,15.4392,34.5196,44.726
+levies_off_bills,vat,central,run_cbp.py,0.0245889,0.0229918,0.0160174,-0.0463482,-0.0166161,-0.0585342,6433.15,9.50383,21.249,44.726
+levies_off_bills,income_tax,central,run_cbp.py,-0.0457005,-0.0296947,0.00531677,-0.0222637,0.0453132,-0.00865775,6010.97,-11.6343,-26.0123,44.726
+levies_off_bills,higher_rate,central,run_cbp.py,-0.173935,-0.134699,-0.037879,-0.0940145,-0.00914733,-0.283683,6344.42,-54.3236,-121.459,44.726
+levies_off_bills,borrow_then_tax,central,run_cbp.py,0.0367555,-0.0228986,-0.0753077,0.00507927,0.0634744,0.035037,-2.24514e-12,-11.9743,-26.7725,44.726
+levies_off_bills,borrow_then_cut,central,run_cbp.py,0.0106797,-0.0227877,-0.0421133,0.101317,0.110312,0.113051,-0,-10.9011,-24.3732,44.726
+cheaper_finance,vat,central,run_cbp.py,0.00929847,0.0237102,0.0561471,0.0131777,0.0264069,-0.0197886,-142.036,10.5751,,44.726
+cheaper_finance,income_tax,central,run_cbp.py,0.0037062,0.0189764,0.0557474,0.0273379,0.0210999,-0.0067026,-171.709,8.64174,,44.726
+network_on_time,vat,central,run_cbp.py,0.0147713,0.0111684,0.00486057,0.0231075,0.0202207,0.0248109,-141.363,4.50397,,44.726
+storage,vat,central,run_cbp.py,0.00727954,0.00709715,0.00737712,0.0523336,0.021897,0.0857489,-60.388,2.95245,,44.726
+levies_off_bills,income_tax,half the basic rate's exposure,financing_matrix.py,0.00844177,0.0108379,0.014679,0.00567996,0.0637968,0.00141256,5934.86,4.62349,10.3374,44.726
+levies_off_bills,income_tax,basic rate from the fitted spread,financing_matrix.py,-0.0389091,-0.0246553,0.00672158,-0.0179669,0.050903,-0.0238455,6022.58,-9.61572,-21.4992,44.726
+levies_off_bills,higher_rate,half the higher rate's exposure,financing_matrix.py,-0.0518152,-0.0336158,0.00769883,-0.0203128,0.0408935,-0.149632,6057.66,-13.1645,-29.4338,44.726
+levies_off_bills,higher_rate,static yield of 1p,financing_matrix.py,-0.12431,-0.092202,-0.0153426,-0.0617708,0.0123,-0.224061,6221.94,-36.9378,-82.5869,44.726
+cheaper_finance,higher_rate,central,financing_matrix.py,0.000510511,0.0195837,0.0704242,0.0372759,0.0245843,0.0717603,-175.858,9.07981,,44.726
+cheaper_finance,lump_sum,central,financing_matrix.py,0.00312828,0.0145808,0.0396432,0.0209314,0.0411188,-0.0205157,-167.469,6.62422,,44.726
+network_on_time,income_tax,central,financing_matrix.py,0.0152644,0.0117793,0.00553053,0.0237606,0.0177711,0.0247661,-140.196,4.76647,,44.726
+network_on_time,higher_rate,central,financing_matrix.py,0.0170069,0.0141167,0.00890568,0.0261906,0.0192146,0.0394871,-141.612,5.7739,,44.726
+storage,income_tax,central,financing_matrix.py,0.00687021,0.00665367,0.00700697,0.0543556,0.0204565,0.0875678,-60.7088,2.76589,,44.726
+storage,higher_rate,central,financing_matrix.py,0.00705033,0.00710957,0.00854963,0.0559125,0.021121,0.100532,-59.6898,2.96974,,44.726
+network_on_time,lump_sum,central,financing_matrix.py,0.0134351,0.00954133,0.00287489,0.0214701,0.019634,0.0217541,-140.045,3.81026,,44.726
+storage,lump_sum,central,financing_matrix.py,0.00627429,0.00575972,0.00519744,0.0531802,0.0242881,0.0851181,-61.5677,2.37828,,44.726

@@ -1,0 +1,99 @@
+table,row,column,value,cell
+intermediate,CPA_B05 & B06,B05 & B06,997.0,'Table 2 - Int Con 2024'!F9
+intermediate,CPA_B05 & B06,C19,24333.0,'Table 2 - Int Con 2024'!Y9
+intermediate,CPA_B05 & B06,D351,4201.0,'Table 2 - Int Con 2024'!AY9
+intermediate,CPA_B05 & B06,D352_3,6096.0,'Table 2 - Int Con 2024'!AZ9
+intermediate,CPA_B05 & B06,L68A,0.0,'Table 2 - Int Con 2024'!BZ9
+intermediate,CPA_B05 & B06,total,36053.0,'Table 2 - Int Con 2024'!DB9
+intermediate,CPA_C19,B05 & B06,222.0,'Table 2 - Int Con 2024'!F28
+intermediate,CPA_C19,C19,2087.0,'Table 2 - Int Con 2024'!Y28
+intermediate,CPA_C19,D351,203.0,'Table 2 - Int Con 2024'!AY28
+intermediate,CPA_C19,D352_3,1.0,'Table 2 - Int Con 2024'!AZ28
+intermediate,CPA_C19,L68A,10.0,'Table 2 - Int Con 2024'!BZ28
+intermediate,CPA_C19,total,45446.0,'Table 2 - Int Con 2024'!DB28
+intermediate,CPA_D351,B05 & B06,111.0,'Table 2 - Int Con 2024'!F54
+intermediate,CPA_D351,C19,288.0,'Table 2 - Int Con 2024'!Y54
+intermediate,CPA_D351,D351,62886.0,'Table 2 - Int Con 2024'!AY54
+intermediate,CPA_D351,D352_3,5389.0,'Table 2 - Int Con 2024'!AZ54
+intermediate,CPA_D351,L68A,2045.0,'Table 2 - Int Con 2024'!BZ54
+intermediate,CPA_D351,total,110337.0,'Table 2 - Int Con 2024'!DB54
+intermediate,CPA_D352_3,B05 & B06,13.0,'Table 2 - Int Con 2024'!F55
+intermediate,CPA_D352_3,C19,22.0,'Table 2 - Int Con 2024'!Y55
+intermediate,CPA_D352_3,D351,22782.0,'Table 2 - Int Con 2024'!AY55
+intermediate,CPA_D352_3,D352_3,20272.0,'Table 2 - Int Con 2024'!AZ55
+intermediate,CPA_D352_3,L68A,0.0,'Table 2 - Int Con 2024'!BZ55
+intermediate,CPA_D352_3,total,55304.0,'Table 2 - Int Con 2024'!DB55
+intermediate,taxes_less_subsidies_on_production,B05 & B06,334.0,'Table 2 - Int Con 2024'!F110
+intermediate,taxes_less_subsidies_on_production,C19,303.0,'Table 2 - Int Con 2024'!Y110
+intermediate,taxes_less_subsidies_on_production,D351,4027.0,'Table 2 - Int Con 2024'!AY110
+intermediate,taxes_less_subsidies_on_production,D352_3,580.0,'Table 2 - Int Con 2024'!AZ110
+intermediate,taxes_less_subsidies_on_production,L68A,0.0,'Table 2 - Int Con 2024'!BZ110
+intermediate,taxes_less_subsidies_on_production,total,26833.0,'Table 2 - Int Con 2024'!DB110
+intermediate,compensation_of_employees,B05 & B06,2205.0,'Table 2 - Int Con 2024'!F111
+intermediate,compensation_of_employees,C19,701.0,'Table 2 - Int Con 2024'!Y111
+intermediate,compensation_of_employees,D351,7413.0,'Table 2 - Int Con 2024'!AY111
+intermediate,compensation_of_employees,D352_3,1516.0,'Table 2 - Int Con 2024'!AZ111
+intermediate,compensation_of_employees,L68A,0.0,'Table 2 - Int Con 2024'!BZ111
+intermediate,compensation_of_employees,total,1415893.0,'Table 2 - Int Con 2024'!DB111
+intermediate,gross_operating_surplus,B05 & B06,12480.0,'Table 2 - Int Con 2024'!F112
+intermediate,gross_operating_surplus,C19,1787.0,'Table 2 - Int Con 2024'!Y112
+intermediate,gross_operating_surplus,D351,25793.0,'Table 2 - Int Con 2024'!AY112
+intermediate,gross_operating_surplus,D352_3,9217.0,'Table 2 - Int Con 2024'!AZ112
+intermediate,gross_operating_surplus,L68A,273654.0,'Table 2 - Int Con 2024'!BZ112
+intermediate,gross_operating_surplus,total,1179853.0,'Table 2 - Int Con 2024'!DB112
+intermediate,gross_value_added,B05 & B06,15019.0,'Table 2 - Int Con 2024'!F113
+intermediate,gross_value_added,C19,2791.0,'Table 2 - Int Con 2024'!Y113
+intermediate,gross_value_added,D351,37233.0,'Table 2 - Int Con 2024'!AY113
+intermediate,gross_value_added,D352_3,11313.0,'Table 2 - Int Con 2024'!AZ113
+intermediate,gross_value_added,L68A,273654.0,'Table 2 - Int Con 2024'!BZ113
+intermediate,gross_value_added,total,2622579.0,'Table 2 - Int Con 2024'!DB113
+intermediate,output,B05 & B06,25154.0,'Table 2 - Int Con 2024'!F114
+intermediate,output,C19,32652.0,'Table 2 - Int Con 2024'!Y114
+intermediate,output,D351,152653.0,'Table 2 - Int Con 2024'!AY114
+intermediate,output,D352_3,51402.0,'Table 2 - Int Con 2024'!AZ114
+intermediate,output,L68A,284071.0,'Table 2 - Int Con 2024'!BZ114
+intermediate,output,total,5014582.0,'Table 2 - Int Con 2024'!DB114
+final_demand,CPA_C19,households,37920.0,'Table 2 - Final Demand 2024'!C28
+final_demand,CPA_C19,npish,0.0,'Table 2 - Final Demand 2024'!D28
+final_demand,CPA_C19,central_government,0.0,'Table 2 - Final Demand 2024'!E28
+final_demand,CPA_C19,local_government,0.0,'Table 2 - Final Demand 2024'!F28
+final_demand,CPA_C19,gfcf,0.0,'Table 2 - Final Demand 2024'!I28
+final_demand,CPA_C19,valuables,0.0,'Table 2 - Final Demand 2024'!J28
+final_demand,CPA_C19,inventories,674.0,'Table 2 - Final Demand 2024'!K28
+final_demand,CPA_C19,exports,12820.0,'Table 2 - Final Demand 2024'!R28
+final_demand,CPA_D351,households,27550.0,'Table 2 - Final Demand 2024'!C54
+final_demand,CPA_D351,npish,0.0,'Table 2 - Final Demand 2024'!D54
+final_demand,CPA_D351,central_government,0.0,'Table 2 - Final Demand 2024'!E54
+final_demand,CPA_D351,local_government,0.0,'Table 2 - Final Demand 2024'!F54
+final_demand,CPA_D351,gfcf,0.0,'Table 2 - Final Demand 2024'!I54
+final_demand,CPA_D351,valuables,0.0,'Table 2 - Final Demand 2024'!J54
+final_demand,CPA_D351,inventories,-41.0,'Table 2 - Final Demand 2024'!K54
+final_demand,CPA_D351,exports,1190.0,'Table 2 - Final Demand 2024'!R54
+final_demand,CPA_D352_3,households,17753.0,'Table 2 - Final Demand 2024'!C55
+final_demand,CPA_D352_3,npish,0.0,'Table 2 - Final Demand 2024'!D55
+final_demand,CPA_D352_3,central_government,0.0,'Table 2 - Final Demand 2024'!E55
+final_demand,CPA_D352_3,local_government,0.0,'Table 2 - Final Demand 2024'!F55
+final_demand,CPA_D352_3,gfcf,0.0,'Table 2 - Final Demand 2024'!I55
+final_demand,CPA_D352_3,valuables,0.0,'Table 2 - Final Demand 2024'!J55
+final_demand,CPA_D352_3,inventories,-31.0,'Table 2 - Final Demand 2024'!K55
+final_demand,CPA_D352_3,exports,337.0,'Table 2 - Final Demand 2024'!R55
+final_demand,CPA_L68A,households,288906.0,'Table 2 - Final Demand 2024'!C81
+final_demand,CPA_L68A,npish,0.0,'Table 2 - Final Demand 2024'!D81
+final_demand,CPA_L68A,central_government,0.0,'Table 2 - Final Demand 2024'!E81
+final_demand,CPA_L68A,local_government,0.0,'Table 2 - Final Demand 2024'!F81
+final_demand,CPA_L68A,gfcf,0.0,'Table 2 - Final Demand 2024'!I81
+final_demand,CPA_L68A,valuables,0.0,'Table 2 - Final Demand 2024'!J81
+final_demand,CPA_L68A,inventories,0.0,'Table 2 - Final Demand 2024'!K81
+final_demand,CPA_L68A,exports,811.0,'Table 2 - Final Demand 2024'!R81
+final_demand,total,households,1708930.0,'Table 2 - Final Demand 2024'!C109
+final_demand,total,npish,57553.0,'Table 2 - Final Demand 2024'!D109
+final_demand,total,central_government,426618.0,'Table 2 - Final Demand 2024'!E109
+final_demand,total,local_government,176831.0,'Table 2 - Final Demand 2024'!F109
+final_demand,total,gfcf,542863.0,'Table 2 - Final Demand 2024'!I109
+final_demand,total,valuables,7034.0,'Table 2 - Final Demand 2024'!J109
+final_demand,total,inventories,6218.0,'Table 2 - Final Demand 2024'!K109
+final_demand,total,exports,882353.0,'Table 2 - Final Demand 2024'!R109
+supply,CPA_B05 & B06,imports,39140.0,'Table 1 - Supply 2024'!H7
+supply,CPA_C19,imports,28699.0,'Table 1 - Supply 2024'!H26
+supply,CPA_D352_3,imports,22.0,'Table 1 - Supply 2024'!H53
+supply,total,imports,903450.0,'Table 1 - Supply 2024'!H107

@@ -1,0 +1,37 @@
+intervention,measure,driver,low_value,high_value,swing
+cheaper_finance,c,Cost of capital cut (0.25pp to 1pp),0.0115896,0.0278476,0.0162580
+cheaper_finance,c,Capacity response (half to double),0.0044009,0.0200365,0.0156356
+cheaper_finance,c,Share of the saving that is a real resource saving (none to all),0.0057331,0.0206223,0.0148892
+cheaper_finance,gdp,Cost of capital cut (0.25pp to 1pp),0.0183984,0.0497170,0.0313186
+cheaper_finance,gdp,Share of the saving that is a real resource saving (none to all),0.0183393,0.0290812,0.0107419
+cheaper_finance,gdp,Capacity response (half to double),0.0196388,0.0292879,0.0096491
+levies_off_bills,c,Plant closures (European mean to UK outturn),-0.0463480,-0.0355813,0.0107667
+levies_off_bills,c,Generators overseas (60% to 90%),-0.0465075,-0.0462686,0.0002388
+levies_off_bills,gdp,Plant closures (European mean to UK outturn),0.0229920,0.0280477,0.0050557
+levies_off_bills,gdp,Generators overseas (60% to 90%),0.0229859,0.0230036,0.0000177
+network_on_time,c,Curtailment avoided (6 to 15 TWh),0.0206855,0.0581023,0.0374168
+network_on_time,c,Grid catches up (2032 to never),0.0118740,0.0418390,0.0299650
+network_on_time,c,Network financing on bills (half to five times),0.0138245,0.0242673,0.0104429
+network_on_time,c,Cost of delay (0% to 8.2%),0.0184040,0.0278100,0.0094060
+network_on_time,c,Constraint premium (15% to 45%),0.0203963,0.0258177,0.0054214
+network_on_time,c,Generators overseas (60% to 90%),0.0200018,0.0246613,0.0046595
+network_on_time,c,Plant closures (European mean to UK outturn),0.0231070,0.0259793,0.0028723
+network_on_time,c,Network owners overseas (40% to 80%),0.0224253,0.0237896,0.0013643
+network_on_time,gdp,Grid catches up (2032 to never),0.0054870,0.0326010,0.0271140
+network_on_time,gdp,Curtailment avoided (6 to 15 TWh),0.0100901,0.0267461,0.0166561
+network_on_time,gdp,Cost of delay (0% to 8.2%),0.0087115,0.0136245,0.0049130
+network_on_time,gdp,Constraint premium (15% to 45%),0.0104670,0.0118690,0.0014021
+network_on_time,gdp,Plant closures (European mean to UK outturn),0.0111680,0.0125479,0.0013799
+network_on_time,gdp,Network financing on bills (half to five times),0.0110620,0.0120162,0.0009542
+network_on_time,gdp,Generators overseas (60% to 90%),0.0109906,0.0115241,0.0005336
+network_on_time,gdp,Network owners overseas (40% to 80%),0.0110913,0.0112455,0.0001542
+storage,c,Curtailed power delivered (4 to 12 TWh),0.0084073,0.0962607,0.0878535
+storage,c,Storage costs abroad (40% to 100%),0.0315870,0.0627075,0.0311205
+storage,c,Generators overseas (60% to 90%),0.0410474,0.0579900,0.0169426
+storage,c,Storage cost (£70k to £100k/MW),0.0371112,0.0523340,0.0152228
+storage,c,Plant closures (European mean to UK outturn),0.0523340,0.0533127,0.0009787
+storage,gdp,Curtailed power delivered (4 to 12 TWh),-0.0043064,0.0185004,0.0228068
+storage,gdp,Storage costs abroad (40% to 100%),0.0046229,0.0120452,0.0074223
+storage,gdp,Storage cost (£70k to £100k/MW),0.0003643,0.0070970,0.0067327
+storage,gdp,Generators overseas (60% to 90%),0.0057437,0.0097981,0.0040544
+storage,gdp,Plant closures (European mean to UK outturn),0.0070970,0.0072511,0.0001541

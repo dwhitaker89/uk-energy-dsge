@@ -1,0 +1,400 @@
+{
+ "schema": "results/v1",
+ "mechanism": "calibration",
+ "label": "The 2025 base calibration, rebuilt from 2024 UK data",
+ "headline": {
+  "value": 0.0586,
+  "units": "share of household spending excluding imputed rent, 2024",
+  "label": "Energy share of household spending (psie)"
+ },
+ "units": "share of household spending excluding imputed rent, 2024",
+ "scenarios": {
+  "central": {
+   "value": 0.0586,
+   "params": {
+    "year": 2024
+   }
+  }
+ },
+ "key_parameters": [
+  {
+   "name": "psie",
+   "label": "Energy share of household spending",
+   "value": 0.0586,
+   "units": "share of spending excl. imputed rent",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "household spending on refined products, electricity and gas / total excl. imputed rent"
+  },
+  {
+   "name": "psip",
+   "label": "Refined products' share of household energy",
+   "value": 0.4556,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "refined products / household energy"
+  },
+  {
+   "name": "psig",
+   "label": "Gas share of household energy",
+   "value": 0.2133,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "gas / household energy"
+  },
+  {
+   "name": "psinp",
+   "label": "Refined products' share of firms' energy",
+   "value": 0.453,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "refined products bought by non-energy industries / their energy purchases"
+  },
+  {
+   "name": "psing",
+   "label": "Gas share of firms' energy",
+   "value": 0.1289,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "gas bought by non-energy industries / their energy purchases"
+  },
+  {
+   "name": "alphaq",
+   "label": "Energy share of non-energy firms' costs",
+   "value": 0.0324,
+   "units": "share of costs",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "energy / (revenue - revenue/eta), non-energy industries"
+  },
+  {
+   "name": "alphakq",
+   "label": "Capital share of the non-energy input bundle",
+   "value": 0.2075,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "(operating surplus + production taxes - revenue/eta) / (costs - energy)"
+  },
+  {
+   "name": "alphab",
+   "label": "Imports' share of the non-energy input bundle",
+   "value": 0.2957,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "non-energy imports / (costs - energy)"
+  },
+  {
+   "name": "alphaku",
+   "label": "Capital share of electricity output",
+   "value": 0.6168,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "1 - alphahu - gas share of electricity output"
+  },
+  {
+   "name": "alphahu",
+   "label": "Labour share of electricity output",
+   "value": 0.0826,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "compensation of employees / output net of own use, industry D351"
+  },
+  {
+   "name": "mg_share",
+   "label": "Net imports as a share of UK gas use",
+   "value": 0.48,
+   "units": "share",
+   "source": {
+    "label": "DESNZ, DUKES 2026 Table 4.1.1 (natural gas), 2023-25 average",
+    "url": "https://assets.publishing.service.gov.uk/media/6a69f47e701b2d693e5b9420/DUKES_4.1.1.xlsx"
+   },
+   "is_assumption": false,
+   "notes": "(imports - exports) / total consumption, 2023-25 average, 2 decimal places"
+  },
+  {
+   "name": "mo_share",
+   "label": "Net imports as a share of UK oil use",
+   "value": 0.54,
+   "units": "share",
+   "source": {
+    "label": "DESNZ, DUKES 2026 Table 3.1.1 (oil), 2023-25 average",
+    "url": "https://assets.publishing.service.gov.uk/media/6a69f0c74dda8076771a4340/DUKES_3.1.1.xlsx"
+   },
+   "is_assumption": false,
+   "notes": "-(total net exports) / inland deliveries, 2023-25 average, 2 decimal places"
+  },
+  {
+   "name": "Govbar",
+   "label": "Government spending relative to non-energy output",
+   "value": 0.1706,
+   "units": "ratio",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false,
+   "notes": "solves the model's steady state for a 2024 government share of GDP (excl. owner-occupied housing)"
+  },
+  {
+   "name": "alphaku_electricity",
+   "label": "Capital share of electricity costs (electricity step)",
+   "value": 0.8017,
+   "units": "share",
+   "source": {
+    "label": "DESNZ, DUKES 2026 Table 5.6 (electricity fuel use and generation), 2024",
+    "url": "https://assets.publishing.service.gov.uk/media/6a6a3616862aaf18d9c629eb/DUKES_5.6.xlsx"
+   },
+   "is_assumption": false
+  },
+  {
+   "name": "alphahu_electricity",
+   "label": "Labour share of electricity costs (electricity step)",
+   "value": 0.1073,
+   "units": "share",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false
+  },
+  {
+   "name": "mgen_electricity",
+   "label": "Gas share of electricity generation",
+   "value": 0.3056,
+   "units": "share",
+   "source": {
+    "label": "DESNZ, DUKES 2026 Table 5.6 (electricity fuel use and generation), 2024",
+    "url": "https://assets.publishing.service.gov.uk/media/6a6a3616862aaf18d9c629eb/DUKES_5.6.xlsx"
+   },
+   "is_assumption": false
+  },
+  {
+   "name": "sgen_electricity",
+   "label": "Generation (wholesale and CfD) share of the retail electricity price",
+   "value": 0.36,
+   "units": "share of a typical household electricity bill",
+   "source": {
+    "label": "Nesta, What's in an energy bill? (Ofgem price cap, late 2025; 35% from January 2026)",
+    "url": "https://www.nesta.org.uk/report/whats-in-an-energy-bill/full/"
+   },
+   "is_assumption": false
+  },
+  {
+   "name": "cfdt_electricity",
+   "label": "Share of generation on fixed-price CfDs",
+   "value": 0.15,
+   "units": "share of GB generation",
+   "source": {
+    "label": "Ember, British power prices are increasingly independent from gas (2025, up from 6.1% in 2019)",
+    "url": "https://ember-energy.org/latest-insights/british-power-prices-are-increasingly-independent-from-gas/"
+   },
+   "is_assumption": false
+  },
+  {
+   "name": "omegag_electricity",
+   "label": "Share of the time gas sets the wholesale price",
+   "value": 0.6,
+   "units": "share of the time",
+   "source": {
+    "label": "DESNZ, Decisive action to break influence of gas on electricity prices (21 April 2026): about 60% today",
+    "url": "https://www.gov.uk/government/news/decisive-action-to-break-influence-of-gas-on-electricity-prices"
+   },
+   "is_assumption": false
+  },
+  {
+   "name": "Govbar_electricity",
+   "label": "Government spending relative to non-energy output (electricity step)",
+   "value": 0.1711,
+   "units": "ratio",
+   "source": {
+    "label": "ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables"
+   },
+   "is_assumption": false
+  },
+  {
+   "name": "eta",
+   "label": "Elasticity of demand for firms' products (markup eta/(eta-1))",
+   "value": 11.0,
+   "units": "elasticity",
+   "source": {
+    "label": "Batten and Millard (2024), Bank of England Staff Working Paper 1,064",
+    "url": "https://www.bankofengland.co.uk/working-paper/2024/energy-and-climate-policy-in-a-dsge-model-of-the-united-kingdom"
+   },
+   "is_assumption": true
+  },
+  {
+   "name": "delta",
+   "label": "Depreciation rate",
+   "value": 0.025,
+   "units": "per quarter",
+   "source": {
+    "label": "ONS capital stocks and fixed capital consumption, 2025 edition (tables 2.1.1, 3.1.1)",
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/datasets/capitalstocksconsumptionoffixedcapital"
+   },
+   "is_assumption": false,
+   "notes": "kept from the paper; ONS data excluding dwellings give 0.0260"
+  },
+  {
+   "name": "beta",
+   "label": "Household discount factor",
+   "value": 0.9925,
+   "units": "per quarter",
+   "source": {
+    "label": "Batten and Millard (2024), Bank of England Staff Working Paper 1,064",
+    "url": "https://www.bankofengland.co.uk/working-paper/2024/energy-and-climate-policy-in-a-dsge-model-of-the-united-kingdom"
+   },
+   "is_assumption": true
+  }
+ ],
+ "status": "draft",
+ "generated": "2026-12-04",
+ "description": "Energy, production and import shares and government spending, from the 2024 supply and use tables and DUKES 2026, checked against the values in base_2025.mod.",
+ "sense_checks": [
+  {
+   "check": "2024 shares equal the values in base_2025.mod (except the three the electricity step replaced)",
+   "expected": "10 of 10 equal",
+   "actual": "10 equal",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Electricity recalibration equals the values in base_2025.mod",
+   "expected": "7 of 7 equal",
+   "actual": "7 equal",
+   "status": "pass",
+   "critical": true
+  },
+  {
+   "check": "Depreciation excluding dwellings (ONS, 2015-24 average) is close to the model's delta",
+   "expected": "0.025 a quarter, within 0.005",
+   "actual": "0.0260 a quarter (10.4% a year)",
+   "status": "pass",
+   "critical": false
+  },
+  {
+   "check": "Model steady-state shares of GDP are within 5 percentage points of 2024 data",
+   "expected": "every gap under 5pp",
+   "actual": "consumption +3.0pp, investment +3.8pp, government -0.0pp, exports +4.2pp",
+   "status": "pass",
+   "critical": false
+  }
+ ],
+ "notebook": "calibrate.py",
+ "parameters": {
+  "psie": 0.0586,
+  "psip": 0.4556,
+  "psig": 0.2133,
+  "psinp": 0.453,
+  "psing": 0.1289,
+  "alphaq": 0.0324,
+  "alphakq": 0.2075,
+  "alphab": 0.2957,
+  "alphaku": 0.6168,
+  "alphahu": 0.0826,
+  "mg_share": 0.48,
+  "mo_share": 0.54,
+  "Govbar": 0.1706
+ },
+ "unrounded": {
+  "psie": 0.05860676,
+  "psip": 0.45564327,
+  "psig": 0.21331843,
+  "psinp": 0.45298451,
+  "psing": 0.12891004,
+  "alphaq": 0.03244145,
+  "alphakq": 0.20750614,
+  "alphab": 0.29567121,
+  "alphaku": 0.61683024,
+  "alphahu": 0.08258046,
+  "mg_share": 0.47790196,
+  "mo_share": 0.5387171,
+  "Govbar": 0.17064236
+ },
+ "data_shares_of_gdp_2024": {
+  "consumption": 0.539667,
+  "investment": 0.162946,
+  "government": 0.229335,
+  "exports": 0.33533
+ },
+ "model_shares_of_gdp": {
+  "consumption": 0.569285,
+  "investment": 0.201437,
+  "government": 0.229278,
+  "exports": 0.37731
+ },
+ "gdp_ex_owner_occupied_housing_2024_gbp_m": 2631296.0,
+ "depreciation_excluding_dwellings_annual": {
+  "2015": 0.101209,
+  "2016": 0.102997,
+  "2017": 0.104208,
+  "2018": 0.103944,
+  "2019": 0.104939,
+  "2020": 0.102562,
+  "2021": 0.104215,
+  "2022": 0.109037,
+  "2023": 0.104913,
+  "2024": 0.102034
+ },
+ "profit_share_of_gdp": 0.111004,
+ "parameters_electricity": {
+  "alphaku": 0.8017,
+  "alphahu": 0.1073,
+  "mgen": 0.3056,
+  "sgen": 0.36,
+  "cfdt": 0.15,
+  "omegag": 0.6,
+  "Govbar": 0.1711
+ },
+ "electricity_workings": {
+  "fuel_share": 0.090988,
+  "alphahu": 0.107328,
+  "alphaku": 0.801683,
+  "mgen": 0.305598,
+  "sgen": 0.36,
+  "cfdt": 0.15,
+  "omegag": 0.6,
+  "fuel_bill_gbp_m": 6284.423371,
+  "gas_resold_gbp_m": 20698.576629,
+  "adjusted_output_gbp_m": 69068.423371
+ },
+ "methodology": "methodology.md"
+}

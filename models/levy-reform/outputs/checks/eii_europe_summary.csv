@@ -1,0 +1,9 @@
+statistic,value
+countries,22
+"mean relative change, log points",-0.110411
+"median relative change, log points",-0.105595
+slope on gas_price_change,0.0764556
+correlation with gas_price_change,0.130402
+slope on electricity_price_change,0.145344
+correlation with electricity_price_change,0.229413
+"pooled slope on gas_price_change, sector effects",0.216615

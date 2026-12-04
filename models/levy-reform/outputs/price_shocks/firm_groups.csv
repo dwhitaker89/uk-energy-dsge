@@ -1,0 +1,31 @@
+economy,price,path,group,label,output_two_years_pct,exports_two_years_pct,employment_two_years_pct,electricity_price_two_years_pct
+2035,gas,ten_percent,1,Energy-intensive manufacturing,-0.1405,-0.1178,-0.1078,0.878
+2035,gas,ten_percent,2,Other electricity-intensive firms,-0.0177,-0.0167,-0.0082,0.849
+2035,gas,ten_percent,3,Rest of the economy,-0.014,-0.0138,-0.0075,0.849
+2035,gas,doubling,1,Energy-intensive manufacturing,-1.3338,-1.1478,-1.0277,9.611
+2035,gas,doubling,2,Other electricity-intensive firms,-0.1755,-0.2068,-0.0914,9.31
+2035,gas,doubling,3,Rest of the economy,-0.146,-0.1882,-0.0929,9.31
+2035,gas,doubling_fear,1,Energy-intensive manufacturing,-1.5545,-1.5121,-1.2619,9.56
+2035,gas,doubling_fear,2,Other electricity-intensive firms,-0.1958,-0.3701,-0.1369,9.321
+2035,gas,doubling_fear,3,Rest of the economy,-0.2037,-0.4117,-0.1773,9.321
+2035,oil,ten_percent,1,Energy-intensive manufacturing,-0.1188,-0.1098,-0.0928,-0.03
+2035,oil,ten_percent,2,Other electricity-intensive firms,-0.0405,-0.0332,-0.0212,-0.013
+2035,oil,ten_percent,3,Rest of the economy,-0.0492,-0.0585,-0.0285,-0.013
+2035,oil,doubling,1,Energy-intensive manufacturing,-1.0067,-0.9344,-0.7801,-0.276
+2035,oil,doubling,2,Other electricity-intensive firms,-0.3602,-0.3011,-0.1934,-0.127
+2035,oil,doubling,3,Rest of the economy,-0.4374,-0.5252,-0.2585,-0.127
+2025,gas,ten_percent,1,Energy-intensive manufacturing,-0.2711,-0.2239,-0.2095,1.287
+2025,gas,ten_percent,2,Other electricity-intensive firms,-0.0277,-0.0303,-0.0121,1.231
+2025,gas,ten_percent,3,Rest of the economy,-0.0228,-0.027,-0.0117,1.231
+2025,gas,doubling,1,Energy-intensive manufacturing,-2.4505,-2.0551,-1.891,13.692
+2025,gas,doubling,2,Other electricity-intensive firms,-0.2666,-0.345,-0.1309,13.137
+2025,gas,doubling,3,Rest of the economy,-0.2309,-0.3296,-0.1391,13.137
+2025,gas,doubling_fear,1,Energy-intensive manufacturing,-2.7378,-2.5351,-2.2001,13.272
+2025,gas,doubling_fear,2,Other electricity-intensive firms,-0.2911,-0.5687,-0.1884,12.817
+2025,gas,doubling_fear,3,Rest of the economy,-0.3103,-0.639,-0.2517,12.818
+2025,oil,ten_percent,1,Energy-intensive manufacturing,-0.1784,-0.2096,-0.1555,-0.151
+2025,oil,ten_percent,2,Other electricity-intensive firms,-0.0481,-0.0787,-0.0326,-0.111
+2025,oil,ten_percent,3,Rest of the economy,-0.068,-0.1221,-0.051,-0.111
+2025,oil,doubling,1,Energy-intensive manufacturing,-1.5514,-1.8427,-1.3488,-1.338
+2025,oil,doubling,2,Other electricity-intensive firms,-0.4354,-0.7219,-0.2993,-0.994
+2025,oil,doubling,3,Rest of the economy,-0.6149,-1.1131,-0.4658,-0.994

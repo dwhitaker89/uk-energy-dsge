@@ -1,0 +1,12 @@
+name,value
+lrate,0.15
+lloc,0.5
+kdep,0.025996254
+dlc,0.01
+invg,0.0086598623
+cbill,1
+cgen,0
+ttb,12
+blearn,0.11723263
+blearn_low,0.038000773
+blearn_high,0.24144607

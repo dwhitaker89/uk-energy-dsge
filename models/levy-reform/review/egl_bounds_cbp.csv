@@ -1,0 +1,5 @@
+case,label,gdp_2y_pct,consumption_2y_pct,d1_consumption_2y_pct,bill_dual_fuel_2y_gbp,levy_receipts_2y_gbp_m,debt_5y_pct_gdp,low_carbon_capacity_5y_pct,gdp_10y_pct,gdp_2040_41_pct,consumption_10y_pct,low_carbon_capacity_10y_pct,break_even_pp,support_gain_2y_pct
+egl_support_half_hedged,"Levy recycled as bill support, half the windfall hedged",-0.009962,-0.029843,-0.040215,24.314788,213.251770,0.028083,0.079258,,,,,,
+risk_premium_0.1pp,A lasting 0.1pp rise in the return required on new low-carbon capacity,,,,,,,,-0.002431,-0.004491,0.005011,-0.423198,,
+risk_premium_0.25pp,A lasting 0.25pp rise in the return required on new low-carbon capacity,,,,,,,,-0.006077,-0.011229,0.012528,-1.057995,,
+break_even,Premium whose ten-year GDP loss equals the support's two-year GDP gain (pp),,,,,,,,,,,,0.031679,0.003850

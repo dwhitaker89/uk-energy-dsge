@@ -1,0 +1,9 @@
+name,what,v11_2025,v12_2030s,source
+mgen,gas share of generation,0.3056,0.05,NESO Clean Power 2030 advice (2024)
+cfdt,CfD share of generation,0.15,0.36,"Ember (May 2026), rounds 1 to 7"
+cr,CfD share of low-carbon output,0.216014,0.378947,cfdt / (1 - mgen)
+omegag,share of the time gas sets the price,0.6,0.5,DESNZ (April 2026)
+fuel_share,gas fuel share of power sector output,0.091,0.0149,2024 fuel bill per unit of gas generation x mgen
+alphaku,capital share of power sector output,0.8017,0.8778,1 - alphahu - fuel share
+alphahu,labour share of power sector output,0.1073,0.1073,unchanged (2024)
+dg,share of extra clean output that displaces gas,1,0.5,gas marginal half the time (DESNZ); bounds 0.25 and 1

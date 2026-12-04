@@ -1,0 +1,19 @@
+fiscal_year,ro_cost_bn_2024_25_prices,fit_cost_bn_2024_25_prices,status,source,url,retrieved
+2026-27,7.7,1.9,published projection,"DESNZ RO final consultation analytical annex (Option 1, CPI); DESNZ FiT indexation analytical annex (CPI)",https://www.gov.uk/government/consultations/renewables-obligation-ro-scheme-indexation-changes/outcome/renewables-obligation-ro-final-consultation-analytical-annex-impact-of-indexation-options-accessible-webpage,2026-11-27
+2027-28,5.9,1.8,published projection,"as above",https://www.gov.uk/government/consultations/feed-in-tariffs-fit-scheme-indexation-changes/analytical-annex-impact-of-indexation-options-html,2026-11-27
+2028-29,5.8,1.8,published projection,"as above",,2026-11-27
+2029-30,5.5,1.8,published projection,"as above",,2026-11-27
+2030-31,5.2,1.7,published projection,"as above",,2026-11-27
+2031-32,4.8,1.5,published projection,"as above",,2026-11-27
+2032-33,4.0,1.4,published projection,"as above",,2026-11-27
+2033-34,3.3,1.2,published projection,"as above",,2026-11-27
+2034-35,2.5,1.1,published projection,"as above",,2026-11-27
+2035-36,1.9,0.9,published projection,"as above",,2026-11-27
+2036-37,1.5,0.8,published projection,"as above; the RO closes on 31 March 2037",,2026-11-27
+2037-38,0.0,0.7,assumption,"FiT tail: linear decline from 0.8 to zero by 2044-45 (tariffs last up to 25 years from installation, 2010-19)",,2026-11-27
+2038-39,0.0,0.6,assumption,"as above",,2026-11-27
+2039-40,0.0,0.5,assumption,"as above",,2026-11-27
+2040-41,0.0,0.4,assumption,"as above",,2026-11-27
+2041-42,0.0,0.3,assumption,"as above",,2026-11-27
+2042-43,0.0,0.2,assumption,"as above",,2026-11-27
+2043-44,0.0,0.1,assumption,"as above",,2026-11-27

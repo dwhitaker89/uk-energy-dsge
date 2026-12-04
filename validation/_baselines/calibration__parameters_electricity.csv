@@ -1,0 +1,8 @@
+parameter,value,value_in_mod_file,source,url
+alphaku,0.8017,0.8017,"DESNZ, DUKES 2026 Table 5.6 (electricity fuel use and generation), 2024",https://assets.publishing.service.gov.uk/media/6a6a3616862aaf18d9c629eb/DUKES_5.6.xlsx
+alphahu,0.1073,0.1073,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables
+mgen,0.3056,0.3056,"DESNZ, DUKES 2026 Table 5.6 (electricity fuel use and generation), 2024",https://assets.publishing.service.gov.uk/media/6a6a3616862aaf18d9c629eb/DUKES_5.6.xlsx
+sgen,0.36,0.36,"Nesta, What's in an energy bill? (Ofgem price cap, late 2025; 35% from January 2026)",https://www.nesta.org.uk/report/whats-in-an-energy-bill/full/
+cfdt,0.15,0.15,"Ember, British power prices are increasingly independent from gas (2025, up from 6.1% in 2019)",https://ember-energy.org/latest-insights/british-power-prices-are-increasingly-independent-from-gas/
+omegag,0.6,0.6,"DESNZ, Decisive action to break influence of gas on electricity prices (21 April 2026): about 60% today",https://www.gov.uk/government/news/decisive-action-to-break-influence-of-gas-on-electricity-prices
+Govbar,0.1711,0.1711,"ONS supply and use tables 1997-2024, Blue Book 2026 edition (2024 tables)",https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/inputoutputsupplyandusetables

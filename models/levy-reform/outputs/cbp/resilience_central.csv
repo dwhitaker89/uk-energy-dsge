@@ -1,0 +1,5 @@
+case,gdp_2y_pct,consumption_2y_pct,household_electricity_price_2y_pct,bill_dual_fuel_2y_gbp
+"plan, hours (gas sets the price 50%)",-0.0119,-0.0380,0.6712,30.9747
+"storage, hours (30%)",-0.0096,-0.0307,0.3968,28.0217
+"plan, price-weighted (68%)",-0.0137,-0.0442,0.9099,33.5419
+"storage, price-weighted (48%)",-0.0114,-0.0368,0.6338,30.5709

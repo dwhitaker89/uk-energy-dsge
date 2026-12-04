@@ -1,0 +1,3 @@
+regime,clw0,clw1,clw2,clw3,clw4,mean_lag_quarters,formula_lag_months,ofgem_lag_months
+quarterly,0,0.5,0.5,0,0,1.5,4.5,5
+six_monthly,0,0.0833333,0.333333,0.416667,0.166667,2.66667,8,8

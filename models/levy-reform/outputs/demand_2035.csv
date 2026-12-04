@@ -1,0 +1,9 @@
+name,volume_ratio,gdp_share_factor
+household_electricity,1.61641541,1.392812192
+business_electricity,1.321138211,1.138381505
+household_gas,0.7242524917,0.6240646396
+business_gas,0.4716981132,0.4064468074
+household_road_fuel,0.5,0.4308336159
+business_oil,1.160540825,1
+total_electricity,1.453183521,1.252160621
+gdp,1.160540825,1

@@ -1,0 +1,7 @@
+name,value,unit,source,url,retrieved
+wholesale_share_of_electricity_bill,0.36,share of a typical household electricity bill,"Nesta, What's in an energy bill? (Ofgem price cap, late 2025; 35% from January 2026)",https://www.nesta.org.uk/report/whats-in-an-energy-bill/full/,2026-11-27
+cfd_share_of_generation,0.15,share of GB generation,"Ember, British power prices are increasingly independent from gas (2025, up from 6.1% in 2019)",https://ember-energy.org/latest-insights/british-power-prices-are-increasingly-independent-from-gas/,2026-11-27
+gas_sets_price_central,0.60,share of the time,"DESNZ, Decisive action to break influence of gas on electricity prices (21 April 2026): about 60% today",https://www.gov.uk/government/news/decisive-action-to-break-influence-of-gas-on-electricity-prices,2026-11-27
+gas_sets_price_high,0.90,share of the time,"UKERC 2025 review of UK energy policy, reported by Carbon Brief: around 90% of the time in 2025",https://www.carbonbrief.org/?p=60974,2026-11-27
+gas_sets_price_2030,0.50,share of the time,"DESNZ (21 April 2026): around half the time by 2030",https://www.gov.uk/government/news/decisive-action-to-break-influence-of-gas-on-electricity-prices,2026-11-27
+wholesale_cfd_eligible_share,0.33,share of GB power supply,"DESNZ (21 April 2026): existing low-carbon generators not on fixed-price contracts, around a third of supply",https://www.gov.uk/government/news/decisive-action-to-break-influence-of-gas-on-electricity-prices,2026-11-27

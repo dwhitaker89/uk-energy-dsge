@@ -2,7 +2,8 @@
 
 Six small panels on one scale, one for each way of paying for taking the RO and FiT levies off bills: each decile's
 consumption, % change from the baseline, average of 2029-30 to 2038-39. The figures are those of the README's
-``cbp-levy-deciles`` table (``write_cbp_tables.levy_deciles_frame``, from ``outputs/cbp/years_central.csv``).
+``cbp-levy-deciles`` table (``write_cbp_tables.levy_deciles_frame``, from ``outputs/cbp/years_central.csv``);
+each panel's header gives GDP and all households' consumption over the same ten years.
 Plain SVG, so the output only changes when the results do. ``tests/test_doc_tables.py`` checks the charts match the
 outputs.
 
@@ -17,7 +18,7 @@ from xml.sax.saxutils import escape
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from write_cbp_tables import LEVY_DECILE_ROUTES, levy_deciles_frame  # noqa: E402
+from write_cbp_tables import LEVY_DECILE_ROUTES, levy_deciles_frame, levy_gdp_frame  # noqa: E402
 
 ROOT = HERE.parents[1]
 IMG = ROOT / "docs" / "img"
@@ -106,13 +107,13 @@ def text(x: float, y: float, s: str, size: int, fill: str, anchor: str = "start"
 
 def chart(mode: str) -> str:
     t = THEMES[mode]
-    m = levy_deciles_frame()
+    m, g = levy_deciles_frame(), levy_gdp_frame()
     title = "Taking the RO and FiT levies off bills: who gains depends on who pays"
     subtitle = "Each income decile's consumption, % change from the baseline, average of 2029-30 to 2038-39"
     desc = "; ".join(
         f"{PANEL_TITLES[run]}: "
         + ", ".join(f"decile {j} {pct(m.loc[run, f'cq_{j}'])}" for j in range(1, 11))
-        + f", all households {pct(m.loc[run, 'c'])}"
+        + f", all households {pct(m.loc[run, 'c'])}, GDP {pct(g.loc[run, 'gdp_10y_pct'])}"
         for run in m.index
     )
     out = [
@@ -139,7 +140,8 @@ def chart(mode: str) -> str:
         x0 = LEFT + col * (PANEL_W + GAP_X)
         top = TOP + row * ROW_H + HEAD_H
         out.append(text(x0, top - 24, PANEL_TITLES[run], 13, t["ink"], weight=600))
-        out.append(text(x0, top - 8, f"All households {pct(m.loc[run, 'c'])}", 12, t["ink2"]))
+        header = f"GDP {pct(g.loc[run, 'gdp_10y_pct'])} \u00b7 consumption {pct(m.loc[run, 'c'])}"
+        out.append(text(x0, top - 8, header, 12, t["ink2"]))
         for v in TICKS:  # hairline grid; the zero line is the baseline
             y = y_of(v, top)
             colour = t["axis"] if v == 0 else t["grid"]
@@ -167,7 +169,7 @@ def chart(mode: str) -> str:
         text(
             WIDTH - RIGHT,
             HEIGHT - 12,
-            "Source: models/levy-reform/outputs/cbp/years_central.csv",
+            "Source: models/levy-reform/outputs/cbp/ (years_central.csv, summary_central.csv)",
             12,
             t["ink2"],
             anchor="end",

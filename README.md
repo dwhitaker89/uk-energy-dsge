@@ -120,7 +120,7 @@ Five-year results, who pays in £bn a year, the gilt premium at its upper bound,
 
 ### Households by income decile: who gains depends on who pays
 
-An example for one intervention: taking the RO and FiT levies off bills (1), paid for in each of the ways the model runs. Each cell is the % change in that income decile's consumption from the baseline, averaged over the ten years 2029-30 to 2038-39.
+An example for one intervention: taking the RO and FiT levies off bills (1), paid for in each of the ways the model runs. Each cell is the % change in that income decile's consumption from the baseline, averaged over the ten years 2029-30 to 2038-39; the last two rows give GDP over the same years and in 2040-41.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/levy-deciles-dark.svg">
@@ -141,16 +141,18 @@ An example for one intervention: taking the RO and FiT levies off bills (1), pai
 | 9 | +0.032% | -0.055% | -0.053% | -0.162% | -0.027% | +0.093% |
 | 10 (highest incomes) | +0.049% | -0.059% | -0.009% | -0.284% | +0.035% | +0.113% |
 | All households | +0.040% | -0.046% | -0.022% | -0.094% | +0.005% | +0.101% |
+| **GDP, 10 yrs** | +0.038% | +0.023% | -0.030% | -0.135% | -0.023% | -0.023% |
+| **GDP in 2040-41** | +0.013% | +0.016% | +0.005% | -0.038% | -0.075% | -0.042% |
 <!-- /generated:cbp-levy-deciles -->
 
-- **On its own** (a lump-sum tax pays, with no distortion), the reform raises every decile's consumption, by 0.03% to 0.06%.
-- **VAT** lowers every decile's consumption, the top half's most (0.04% to 0.06%).
-- **The basic rate** leaves deciles 1 to 3 better off and deciles 4 to 10 worse off.
-- **The higher rate** falls on the top: decile 10's consumption is 0.28% lower and decile 9's 0.16%, while deciles 1 to 4 barely move or gain.
-- **Borrowing for five years, then the basic rate,** leaves deciles 1 to 4 and 10 better off over ten years, but much of the cost comes later: by 2040-41 GDP is 0.075% lower.
-- **Borrowing, then spending cuts,** raises every decile's consumption by about 0.1%, but by shrinking public services, which the model doesn't value (see Caveats).
+- **On its own** (a lump-sum tax pays, with no distortion), the reform raises every decile's consumption, by 0.03% to 0.06%, and GDP by 0.038%.
+- **VAT** lowers every decile's consumption, the top half's most (0.04% to 0.06%), yet GDP still rises (+0.023%): of the taxes, it does least harm to hours worked.
+- **The basic rate** leaves deciles 1 to 3 better off and deciles 4 to 10 worse off, and lowers GDP (-0.030%).
+- **The higher rate** falls on the top: decile 10's consumption is 0.28% lower and decile 9's 0.16%, while deciles 1 to 4 barely move or gain. It lowers GDP most (-0.135%), as higher-rate taxpayers cut their hours.
+- **Borrowing for five years, then the basic rate,** leaves deciles 1 to 4 and 10 better off over ten years. GDP rises for five years, then falls as interest and the tax build up: -0.023% over ten years and -0.075% by 2040-41.
+- **Borrowing, then spending cuts,** raises every decile's consumption by about 0.1%, while GDP falls (-0.023% over ten years, -0.042% by 2040-41). The cuts are to public services: they count in GDP, but the model doesn't value them for households (see Caveats).
 
-`write_cbp_tables.py` and `write_cbp_charts.py` build the table and the chart from `models/levy-reform/outputs/cbp/years_central.csv`; every run and decile is there by fiscal year (`cq_1` to `cq_10`).
+`write_cbp_tables.py` and `write_cbp_charts.py` build the table and the chart from `models/levy-reform/outputs/cbp/years_central.csv`, where every run and decile is given by fiscal year (`cq_1` to `cq_10`), and GDP from `summary_central.csv`.
 
 **World price shocks.** The same model runs world gas and oil price shocks (`models/levy-reform/price_shocks.py`; results in `models/levy-reform/outputs/price_shocks/`). A 2026-style doubling of world gas prices for a year cuts consumption by about £7.0bn a year over two years in the 2035 economy of the interventions, against £9.6bn in today's (2025) economy, because gas sets the electricity price less often and less of it is imported. With 2022-style market fear pushing up the forward prices that set the price cap, the costs are £10.1bn and £13.4bn. A doubling of world oil prices costs more: £12.4bn a year in 2035 and £23.1bn today. A 10% rise in world gas prices costs about 0.012% of GDP over two years in 2035 and adds about £31 to a typical bill; with storage and flexibility cutting how often gas sets the price, about 0.010% and £28. A doubling is far outside the range where a linear model is accurate, so these figures are indicative. The 2022 back-cast (`backcast_2022.py`; `outputs/backcast_2022/scorecard.csv`) matches households' bills and CPI gas by construction, sets 2022's fall in industrial gas use and energy-intensive output, and reports the rest against the outturns.
 

@@ -60,8 +60,8 @@
   "ran_at": "2026-12-04 13:49"
  },
  "levy-reform/write_cbp_tables.py": {
-  "code_hash": "2e11135d29e8",
-  "ran_at": "2026-12-04 14:09"
+  "code_hash": "9d908ccb07ad",
+  "ran_at": "2026-12-04 14:20"
  },
  "levy-reform/review/higher_rate_probe.py": {
   "code_hash": "4c495360665f",
@@ -100,7 +100,7 @@
   "ran_at": "2026-12-04 10:36"
  },
  "levy-reform/write_cbp_charts.py": {
-  "code_hash": "6537f35bd3b7",
-  "ran_at": "2026-12-04 14:09"
+  "code_hash": "dbb3d5bf6ca9",
+  "ran_at": "2026-12-04 14:20"
  }
 }

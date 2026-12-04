@@ -6,7 +6,8 @@ No figure in these tables is typed by hand. Each sits between ``<!-- generated:N
 ``outputs/cbp/higher_rate_*.csv`` (``calibrate_cbp_households.py``) and ``review/higher_rate_probe.csv``
 (``review/higher_rate_probe.py``); the funding matrix from ``review/financing_matrix.csv``
 (``review/financing_matrix.py``) and the Electricity Generator Levy's runs from ``outputs/cbp/egl_support_central.csv``.
-The levy reform's decile table in README.md is built from ``outputs/cbp/years_central.csv``.
+The levy reform's decile table in README.md is built from ``outputs/cbp/years_central.csv``, with GDP from
+``outputs/cbp/summary_central.csv``.
 ``tests/test_doc_tables.py``
 checks the documents match the outputs. Figures in the prose around the tables are checked by hand.
 
@@ -681,12 +682,21 @@ def levy_deciles_frame() -> pd.DataFrame:
     return y.groupby("scenario")[columns].mean().loc[list(LEVY_DECILE_ROUTES)]
 
 
+def levy_gdp_frame() -> pd.DataFrame:
+    """GDP under each way of paying for the levy reform: ten-year average and 2040-41 (summary_central.csv)."""
+    s = pd.read_csv(OUT / "summary_central.csv").set_index("run")
+    return s.loc[list(LEVY_DECILE_ROUTES), ["gdp_10y_pct", "gdp_2040_41_pct"]]
+
+
 def levy_deciles() -> str:
-    """Taking the RO and FiT levies off bills: each income decile's consumption under each way of paying for it."""
-    m = levy_deciles_frame()
+    """Taking the RO and FiT levies off bills: each income decile's consumption under each way of paying for it,
+    then GDP."""
+    m, g = levy_deciles_frame(), levy_gdp_frame()
     labels = {1: "1 (lowest incomes)", 10: "10 (highest incomes)"}
     rows = [[labels.get(j, str(j)), *(pct(m.loc[run, f"cq_{j}"]) for run in m.index)] for j in range(1, 11)]
     rows.append(["All households", *(pct(m.loc[run, "c"]) for run in m.index)])
+    rows.append(["**GDP, 10 yrs**", *(pct(g.loc[run, "gdp_10y_pct"]) for run in m.index)])
+    rows.append(["**GDP in 2040-41**", *(pct(g.loc[run, "gdp_2040_41_pct"]) for run in m.index)])
     return table(["Decile", *LEVY_DECILE_ROUTES.values()], rows)
 
 
